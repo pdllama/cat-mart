@@ -1,4 +1,4 @@
-import { createBrowserRouter, Outlet } from "react-router";
+import { createBrowserRouter, Outlet, RouterProvider } from "react-router";
 import { Box } from "@mui/material";
 import Nav from "./partials/nav";
 import Footer from "./partials/footer";
@@ -7,11 +7,15 @@ import unknown from "./routes/unknown";
 
 // Final wrapper connecting navbar and footer, and also another wrapper to ensure it displays correctly.
 function NavFooterWrapper() {
-    <Box class="flex flex-col justify-center items-center min-h-[100vh] m-0">
+    return (
+    <Box className="flex flex-col justify-center items-center min-h-screen m-0">
         <Nav/>
+        <Box className="flex grow">
         <Outlet/>
+        </Box>
         <Footer/>
     </Box>
+    )
 }
 
 function Router() {
@@ -28,6 +32,10 @@ function Router() {
             ]
         }
     ])
+
+    return (
+        <RouterProvider router={router}/>
+    );
 }
 
 export default Router;

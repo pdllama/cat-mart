@@ -12,6 +12,11 @@ code {
     monospace;
 }
 
+@import "./../node_modules/tailwindcss/tailwind.css";
+
+/* @import "./../node_modules/tailwindcss"; */
+/* 
+
 @tailwind base;
 @tailwind components;
-@tailwind utilities;
+@tailwind utilities; */
