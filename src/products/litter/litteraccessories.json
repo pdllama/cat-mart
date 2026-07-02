@@ -1,0 +1,96 @@
+[
+    {
+        "sku": "LIT-ACC-001",
+        "brand": "Litter Locker",
+        "name": "Design Plus Disposal Pail System",
+        "price": 29.99
+      },
+      {
+        "sku": "LIT-ACC-002",
+        "brand": "Litter Genie",
+        "name": "Plus Odor Barrier Refill Cartridge (3-Pack)",
+        "price": 21.49
+      },
+      {
+        "sku": "LIT-ACC-003",
+        "brand": "Gorilla Grip",
+        "name": "Premium Phthalate-Free Trapping Mat XL",
+        "price": 16.99
+      },
+      {
+        "sku": "LIT-ACC-004",
+        "brand": "Durable Pets",
+        "name": "Ergonomic Aluminium Metal Litter Scoop",
+        "price": 9.99
+      },
+      {
+        "sku": "LIT-ACC-005",
+        "brand": "Petfusion",
+        "name": "Tough Grip Premium Silicone Litter Mat",
+        "price": 22.95
+      },
+      {
+        "sku": "LIT-ACC-006",
+        "brand": "Nature's Miracle",
+        "name": "Enzymatic Urine Destroyer Intense Spray",
+        "price": 12.49,
+        "volume": 0.946
+      },
+      {
+        "sku": "LIT-ACC-007",
+        "brand": "Arm & Hammer",
+        "name": "Deodorizer Powder Double Duty Crystals",
+        "price": 4.99,
+        "mass": 850
+      },
+      {
+        "sku": "LIT-ACC-008",
+        "brand": "Catit",
+        "name": "Magic Blue Odor Neutralizing Cartridge",
+        "price": 8.99
+      },
+      {
+        "sku": "LIT-ACC-009",
+        "brand": "Modkat",
+        "name": "Heavy Duty Tarpaulin Replaceable Liner Type A",
+        "price": 14.5
+      },
+      {
+        "sku": "LIT-ACC-010",
+        "brand": "Biokleen",
+        "name": "Bac-To-Fuel Natural Stain Remover",
+        "price": 11.99,
+        "volume": 0.946
+      },
+      {
+        "sku": "LIT-ACC-011",
+        "brand": "Van Ness",
+        "name": "Eco-Friendly Sifting Plastic Scoop",
+        "price": 2.49
+      },
+      {
+        "sku": "LIT-ACC-012",
+        "brand": "Rocco & Roxie",
+        "name": "Professional Strength Bio-Enzymatic Eliminator",
+        "price": 19.97,
+        "volume": 0.946
+      },
+      {
+        "sku": "LIT-ACC-013",
+        "brand": "Non-Skid Designs",
+        "name": "Dual Layer Honeycomb Trapping Pad",
+        "price": 15.99
+      },
+      {
+        "sku": "LIT-ACC-014",
+        "brand": "Fresh Step",
+        "name": "Litter Box Deodorizing Pods (2ct)",
+        "price": 5.79
+      },
+      {
+        "sku": "LIT-ACC-015",
+        "brand": "Purina Tidy Cats",
+        "name": "Breeze Litter System Replacement Pads (10ct)",
+        "price": 13.49
+      }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "sku": "FUR-SCR-001",
+        "brand": "Petfusion",
+        "name": "Ultimate Cat Scratcher Lounge",
+        "price": 49.95
+      },
+      {
+        "sku": "FUR-SCR-002",
+        "brand": "Suck UK",
+        "name": "Cat DJ Scratching Deck Board",
+        "price": 35.0
+      },
+      {
+        "sku": "FUR-SCR-003",
+        "brand": "Necoichi",
+        "name": "Cats Head Shaped Cardboard Scratcher Bed",
+        "price": 21.99
+      },
+      {
+        "sku": "FUR-SCR-004",
+        "brand": "SmartyKat",
+        "name": "Super Scratcher Sisal and Carpet Pad",
+        "price": 11.49
+      },
+      {
+        "sku": "FUR-SCR-005",
+        "brand": "Pioneer Pet",
+        "name": "SmartCat Ultimate Sisal Scratching Post",
+        "price": 45.99
+      },
+      {
+        "sku": "FUR-SCR-006",
+        "brand": "Fat Cat",
+        "name": "Big Mama's Scratch and Play Ramp",
+        "price": 14.25
+      },
+      {
+        "sku": "FUR-SCR-007",
+        "brand": "Petstages",
+        "name": "Easy Life Hammock Cardboard Scratcher",
+        "price": 16.99
+      },
+      {
+        "sku": "FUR-SCR-008",
+        "brand": "Catit",
+        "name": "Style Scratcher Bench with Catnip",
+        "price": 12.99
+      },
+      {
+        "sku": "FUR-SCR-009",
+        "brand": "District 70",
+        "name": "Sardine Can Funky Cardboard Scratcher",
+        "price": 27.5
+      },
+      {
+        "sku": "FUR-SCR-010",
+        "brand": "Furhaven",
+        "name": "Wave Furry Slat Lounger Scratcher",
+        "price": 19.99
+      },
+      {
+        "sku": "FUR-SCR-011",
+        "brand": "Navaris",
+        "name": "Sisal Furniture Protector Scratch Shield",
+        "price": 22.99
+      },
+      {
+        "sku": "FUR-SCR-012",
+        "brand": "4Claws",
+        "name": "Wall Mounted Sisal Scratching Post",
+        "price": 29.99
+      },
+      {
+        "sku": "FUR-SCR-013",
+        "brand": "Way Basics",
+        "name": "Modern Eco Vertical Scratch Pad",
+        "price": 15.0
+      },
+      {
+        "sku": "FUR-SCR-014",
+        "brand": "Penn-Plax",
+        "name": "Playful Cat Face Sisal Mat",
+        "price": 9.99
+      }
+]

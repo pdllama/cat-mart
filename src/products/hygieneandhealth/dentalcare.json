@@ -1,0 +1,98 @@
+[
+    {
+        "sku": "HYG-DEN-001",
+        "brand": "Virbac",
+        "name": "C.E.T. Enzymatic Poultry Flavor Toothpaste",
+        "price": 11.99,
+        "mass": 70
+      },
+      {
+        "sku": "HYG-DEN-002",
+        "brand": "TropiClean",
+        "name": "Fresh Breath No-Brushing Dental Gel",
+        "price": 9.49,
+        "volume": 0.059
+      },
+      {
+        "sku": "HYG-DEN-003",
+        "brand": "Oxyfresh",
+        "name": "Premium Pet Water Additive Odorless",
+        "price": 16.95,
+        "volume": 0.473
+      },
+      {
+        "sku": "HYG-DEN-004",
+        "brand": "VetriScience",
+        "name": "Perio Support Powder Dental Supplement",
+        "price": 18.5,
+        "mass": 120
+      },
+      {
+        "sku": "HYG-DEN-005",
+        "brand": "PetzLife",
+        "name": "Oral Care Gel Salmon Flavor",
+        "price": 24.99,
+        "mass": 118
+      },
+      {
+        "sku": "HYG-DEN-006",
+        "brand": "SmileDenX",
+        "name": "Dental Care Wipes (50ct)",
+        "price": 6.29
+      },
+      {
+        "sku": "HYG-DEN-007",
+        "brand": "Nylabone",
+        "name": "Advanced Oral Care Cat Dental Kit",
+        "price": 7.99
+      },
+      {
+        "sku": "HYG-DEN-008",
+        "brand": "Sentry",
+        "name": "Petrodex Enzymatic Malt Toothpaste",
+        "price": 8.49,
+        "mass": 70
+      },
+      {
+        "sku": "HYG-DEN-009",
+        "brand": "Purina Pro Plan",
+        "name": "Dental Crunch Feline Veterinary Diets",
+        "price": 14.99,
+        "mass": 51
+      },
+      {
+        "sku": "HYG-DEN-010",
+        "brand": "Arm & Hammer",
+        "name": "Complete Care Fresh Breath Spray",
+        "price": 5.99,
+        "volume": 0.237
+      },
+      {
+        "sku": "HYG-DEN-011",
+        "brand": "Lebalab",
+        "name": "Radical Feline Oral Gel and Applicator",
+        "price": 21.0,
+        "mass": 50      
+    },
+      {
+        "sku": "HYG-DEN-012",
+        "brand": "MaxiGuard",
+        "name": "Oral Cleansing Gel with Vitamin C",
+        "price": 15.75,
+        "volume": 0.059
+      },
+      {
+        "sku": "HYG-DEN-013",
+        "brand": "Ark Naturals",
+        "name": "Kiss Me-ow Cleaning Dental Chews Chicken Flavor",
+        "price": 5.49,
+        "mass": 170
+      },
+      {
+        "sku": "HYG-DEN-014",
+        "brand": "Oratene",
+        "name": "Brushless Oral Care Water Additive",
+        "price": 19.99,
+        "volume": 0.118
+      }
+]

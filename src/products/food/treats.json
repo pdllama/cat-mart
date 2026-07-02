@@ -1,0 +1,107 @@
+[
+    {
+        "sku": "FOO-TRE-001",
+        "brand": "Inaba Churu",
+        "name": "Lickable Puree Chicken Variety Pack (20 tubes)",
+        "price": 14.99,
+        "mass": 280
+      },
+      {
+        "sku": "FOO-TRE-002",
+        "brand": "Greenies",
+        "name": "Feline Dental Treats Oven Roasted Chicken",
+        "price": 4.99,
+        "mass": 130
+      },
+      {
+        "sku": "FOO-TRE-003",
+        "brand": "Temptations",
+        "name": "Classic Tasty Chicken Flavor Crunchy Treats",
+        "price": 3.79,
+        "mass": 180
+      },
+      {
+        "sku": "FOO-TRE-004",
+        "brand": "PureBites",
+        "name": "100% Pure Freeze-Dried Chicken Breast Treats",
+        "price": 9.49,
+        "mass": 31
+      },
+      {
+        "sku": "FOO-TRE-005",
+        "brand": "Orijen",
+        "name": "Freeze-Dried Six Fish Cat Treats",
+        "price": 6.99,
+        "mass": 35
+      },
+      {
+        "sku": "FOO-TRE-006",
+        "brand": "Cat-Man-Doo",
+        "name": "Life Essentials Freeze-Dried Chicken Littles",
+        "price": 12.5,
+        "mass": 140
+      },
+      {
+        "sku": "FOO-TRE-007",
+        "brand": "Party Mix",
+        "name": "Purina Friskies Beachside Crunch",
+        "price": 3.29,
+        "mass": 170
+      },
+      {
+        "sku": "FOO-TRE-008",
+        "brand": "Vital Essentials",
+        "name": "Freeze-Dried Raw Ahi Tuna Treats",
+        "price": 5.99,
+        "mass": 31
+      },
+      {
+        "sku": "FOO-TRE-009",
+        "brand": "Hartz",
+        "name": "Delectables Lickable Stew Treat Variety Pack",
+        "price": 8.49,
+        "mass": 480
+      },
+      {
+        "sku": "FOO-TRE-010",
+        "brand": "Blue Buffalo",
+        "name": "Bursts Crunchy Liver Flavor Treats",
+        "price": 3.99,
+        "mass": 140
+      },
+      {
+        "sku": "FOO-TRE-011",
+        "brand": "NutriBites",
+        "name": "Freeze Dried Salmon Bites",
+        "price": 36.99,
+        "mass": 520
+      },
+      {
+        "sku": "FOO-TRE-012",
+        "brand": "KONG",
+        "name": "Natural Premium North American Catnip",
+        "price": 5.99,
+        "mass": 56
+      },
+      {
+        "sku": "FOO-TRE-013",
+        "brand": "Shameless Pets",
+        "name": "Upcycled Catnip Chill Crunchy Treats",
+        "price": 4.29,
+        "mass": 70
+      },
+      {
+        "sku": "FOO-TRE-014",
+        "brand": "Plato",
+        "name": "Wild Caught Whole Fish Treats",
+        "price": 7.99,
+        "mass": 43
+      },
+      {
+        "sku": "FOO-TRE-015",
+        "brand": "Zuke's",
+        "name": "Natural Purrz Tender Chicken Recipe Cat Treats",
+        "price": 4.89,
+        "mass": 85
+      }
+]

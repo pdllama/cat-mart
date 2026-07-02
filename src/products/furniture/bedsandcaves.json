@@ -1,0 +1,93 @@
+[
+    {
+    "sku": "FUR-BED-001",
+    "brand": "Best Friends by Sheri",
+    "name": "The Original Calming Donut Shag Fur Bed",
+    "price": 34.99
+    },
+    {
+    "sku": "FUR-BED-002",
+    "brand": "K&H Pet Products",
+    "name": "EZ Mount Window Bed Sill Perch",
+    "price": 29.95
+    },
+    {
+    "sku": "FUR-BED-003",
+    "brand": "Furhaven",
+    "name": "Orthopedic Ergonomic Luxe Lounger",
+    "price": 24.99
+    },
+    {
+    "sku": "FUR-BED-004",
+    "brand": "Pet Magasin",
+    "name": "Self-Warming Thermal Cat Bed (2-Pack)",
+    "price": 18.99
+    },
+    
+    {
+    "sku": "FUR-BED-005",
+    "brand": "Armarkat",
+    "name": "Cubble Bed Ultra Plush and Soft",
+    "price": 27.0
+    },
+    {
+    "sku": "FUR-BED-006",
+    "brand": "MidWest Homes for Pets",
+    "name": "Quiet Time Ombre Swirl Deluxe Crate Mat",
+    "price": 12.99
+    },
+    {
+    "sku": "FUR-BED-007",
+    "brand": "Aspen Pet",
+    "name": "Self-Warming Corduroy Lounge Sleeper",
+    "price": 16.49
+    },
+    {
+    "sku": "FUR-BED-008",
+    "brand": "Meowfia",
+    "name": "Felted Merino Wool Round Cat Bed",
+    "price": 39.99
+    },
+    {
+    "sku": "FUR-BED-009",
+    "brand": "Sharky Pets",
+    "name": "Novelty Shark Shape Plush Cushion Bed",
+    "price": 21.5
+    },
+    {
+    "sku": "FUR-BED-010",
+    "brand": "Twin Critters",
+    "name": "KuddleKave Handcrafted Wool Pod",
+    "price": 41.5
+    },
+    {
+    "sku": "FUR-BED-011",
+    "brand": "K&H Pet Products",
+    "name": "Birchwood Thermo-Mod Heated Cat Cave",
+    "price": 59.99
+    },
+    {
+    "sku": "FUR-BED-012",
+    "brand": "Hepper",
+    "name": "Nest Cat Bed Modern Basin Pod",
+    "price": 45.0
+    },
+    {
+    "sku": "FUR-BED-013",
+    "brand": "Bowsers",
+    "name": "Microvelvet Donut Cat Bed",
+    "price": 75.0
+    },
+    {
+    "sku": "FUR-BED-014",
+    "brand": "Petnc",
+    "name": "Corduroy Covered Dome Tent Cave",
+    "price": 17.5
+    },
+    {
+    "sku": "FUR-BED-015",
+    "brand": "Meyou Paris",
+    "name": "The Cube Luxury Woven Cotton Cocoon",
+    "price": 199.0
+    }
+]

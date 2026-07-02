@@ -1,0 +1,106 @@
+[
+    {
+        "sku": "FED-FOU-001",
+        "brand": "Catit",
+        "name": "Flower Stainless Steel Top Water Fountain",
+        "price": 29.99,
+        "volume": 3.0
+      },
+      {
+        "sku": "FED-FOU-002",
+        "brand": "PetSafe",
+        "name": "Drinkwell Platinum Cat Fountain",
+        "price": 44.99,
+        "volume": 5.0
+      },
+      {
+        "sku": "FED-FOU-003",
+        "brand": "Pioneer Pet",
+        "name": "Raindrop Stainless Steel Fountain",
+        "price": 39.99,
+        "volume": 1.7
+      },
+      {
+        "sku": "FED-FOU-004",
+        "brand": "Veken",
+        "name": "Automatic Pet Fountain with Triple Filters",
+        "price": 24.99,
+        "volume": 2.5
+      },
+      {
+        "sku": "FED-FOU-005",
+        "brand": "PetKit",
+        "name": "Eversweet 3 Smart Water Fountain",
+        "price": 49.99,
+        "volume": 1.35
+      },
+      {
+        "sku": "FED-FOU-006",
+        "brand": "Catit",
+        "name": "PIXI Cat Water Fountain",
+        "price": 34.99,
+        "volume": 2.5
+      },
+      {
+        "sku": "FED-FOU-007",
+        "brand": "Cepheus",
+        "name": "Ceramic Pet Water Fountain",
+        "price": 42.99,
+        "volume": 1.6
+      },
+      {
+        "sku": "FED-FOU-008",
+        "brand": "NPET",
+        "name": "WF050 Transparent Cat Fountain",
+        "price": 19.99,
+        "volume": 1.5
+      },
+      {
+        "sku": "FED-FOU-009",
+        "brand": "Tomxcute",
+        "name": "Stainless Steel Ultra-Quiet Fountain",
+        "price": 27.99,
+        "volume": 3.2
+      },
+      {
+        "sku": "FED-FOU-010",
+        "brand": "PetSafe",
+        "name": "Seaside Stainless Steel Fountain",
+        "price": 32.99,
+        "volume": 1.8
+      },
+      {
+        "sku": "FED-FOU-011",
+        "brand": "Miaustore",
+        "name": "Large Ceramic Handmade Cat Fountain",
+        "price": 69.0
+      },
+      {
+        "sku": "FED-FOU-012",
+        "brand": "Pagoda",
+        "name": "Drinkwell Ceramic Pagoda Fountain",
+        "price": 59.99,
+        "volume": 2.0
+      },
+      {
+        "sku": "FED-FOU-013",
+        "brand": "Parner",
+        "name": "Cubic Pet Water Fountain",
+        "price": 21.99,
+        "volume": 2.4
+      },
+      {
+        "sku": "FED-FOU-014",
+        "brand": "Hommii",
+        "name": "Silenced Flower Pet Fountain",
+        "price": 22.5,
+        "volume": 2.0
+      },
+      {
+        "sku": "FED-FOU-015",
+        "brand": "Swan",
+        "name": "Pioneer Pet Swan Drinking Fountain",
+        "price": 26.99,
+        "volume": 2.3
+      }
+]

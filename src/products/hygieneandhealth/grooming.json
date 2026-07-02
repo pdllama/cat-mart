@@ -1,0 +1,94 @@
+[
+    {
+        "sku": "HYG-GRO-001",
+        "brand": "FURminator",
+        "name": "Undercoat Deshedding Tool for Long Hair",
+        "price": 31.99
+      },
+      {
+        "sku": "HYG-GRO-002",
+        "brand": "Hertzko",
+        "name": "Self-Cleaning Slicker Slick Brush",
+        "price": 15.99
+      },
+      {
+        "sku": "HYG-GRO-003",
+        "brand": "Safari",
+        "name": "Professional Stainless Steel Nail Trimmer",
+        "price": 8.49
+      },
+      {
+        "sku": "HYG-GRO-004",
+        "brand": "Celemoon",
+        "name": "Ultra-Soft Silicone Washing Grooming Brush",
+        "price": 7.79
+      },
+      {
+        "sku": "HYG-GRO-005",
+        "brand": "Burts Bees",
+        "name": "Dander Reducing Spray with Colloidal Oat",
+        "price": 6.99,
+        "volume": 0.296
+      },
+      {
+        "sku": "HYG-GRO-006",
+        "brand": "Earthbath",
+        "name": "Hypo-Allergenic Cat Grooming Wipes (100ct)",
+        "price": 13.5
+      },
+      {
+        "sku": "HYG-GRO-007",
+        "brand": "Chris Christensen",
+        "name": "Oval Pin Premium Slicker Brush",
+        "price": 42.0
+      },
+      {
+        "sku": "HYG-GRO-008",
+        "brand": "Pet Teezer",
+        "name": "De-shedding and Grooming Hand Brush",
+        "price": 14.0
+      },
+      {
+        "sku": "HYG-GRO-009",
+        "brand": "KONG",
+        "name": "ZoomGroom Cat Massaging Brush",
+        "price": 7.49
+      },
+      {
+        "sku": "HYG-GRO-010",
+        "brand": "Pidan",
+        "name": "Dual-Sided Stainless Dematting Comb",
+        "price": 18.0
+      },
+      {
+        "sku": "HYG-GRO-011",
+        "brand": "Resco",
+        "name": "Original Deluxe Guillotine Nail Clipper",
+        "price": 19.99
+      },
+      {
+        "sku": "HYG-GRO-012",
+        "brand": "Miracle Corp",
+        "name": "Fine Tooth Slicker De-Matting Comb",
+        "price": 9.99
+      },
+      {
+        "sku": "HYG-GRO-013",
+        "brand": "Well & Good",
+        "name": "Ergonomic Undercoat Cat Rake",
+        "price": 12.49
+      },
+      {
+        "sku": "HYG-GRO-014",
+        "brand": "Groomer's Goop",
+        "name": "De-Greaser Cream Formula for Coats",
+        "price": 16.99,
+        "mass": 794
+      },
+      {
+        "sku": "HYG-GRO-015",
+        "brand": "JW Pet",
+        "name": "Gripsoft Cat Flea Fine Comb",
+        "price": 6.99
+      }
+]

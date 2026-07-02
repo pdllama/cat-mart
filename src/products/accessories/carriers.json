@@ -1,0 +1,92 @@
+[
+   {
+        "sku": "ACC-CAR-001",
+        "brand": "Sherpa",
+        "name": "Original Deluxe Travel Pet Carrier",
+        "price": 42.99
+      },
+      {
+        "sku": "ACC-CAR-002",
+        "brand": "Sleepypod",
+        "name": "Atom Pet Tote",
+        "price": 119.99
+      },
+      {
+        "sku": "ACC-CAR-003",
+        "brand": "Petmate",
+        "name": "Two-Door Top-Load Kennel",
+        "price": 34.5
+      },
+      {
+        "sku": "ACC-CAR-004",
+        "brand": "SportPet",
+        "name": "Foldable Plastic Cat Carrier",
+        "price": 28.99
+      },
+      {
+        "sku": "ACC-CAR-005",
+        "brand": "Henkelion",
+        "name": "Soft-Sided Airline Approved Carrier",
+        "price": 25.99
+      },
+      {
+        "sku": "ACC-CAR-006",
+        "brand": "Mr. Peanut's",
+        "name": "Gold Series Expandable Carrier",
+        "price": 49.95
+      },
+      {
+        "sku": "ACC-CAR-007",
+        "brand": "Texsens",
+        "name": "Innovative Bubble Backpack Carrier",
+        "price": 39.99
+      },
+      {
+        "sku": "ACC-CAR-008",
+        "brand": "Necoichi",
+        "name": "Ultra Light Portable Cat Cage",
+        "price": 32.0
+      },
+      {
+        "sku": "ACC-CAR-009",
+        "brand": "Catit",
+        "name": "Profile Voyageur Carrier",
+        "price": 29.99
+      },
+      {
+        "sku": "ACC-CAR-010",
+        "brand": "K&H Pet Products",
+        "name": "Mod Capsule Pet Carrier",
+        "price": 54.99
+      },
+      {
+        "sku": "ACC-CAR-011",
+        "brand": "Paws & Pals",
+        "name": "Rolling Backpack Pet Carrier",
+        "price": 45.0
+      },
+      {
+        "sku": "ACC-CAR-012",
+        "brand": "EliteField",
+        "name": "Soft-Sided Faux Fur Mat Carrier",
+        "price": 31.99
+      },
+      {
+        "sku": "ACC-CAR-013",
+        "brand": "Gen7Pets",
+        "name": "Commuter Pet Carrier & Car Seat",
+        "price": 89.99
+      },
+      {
+        "sku": "ACC-CAR-014",
+        "brand": "Sturdi Products",
+        "name": "SturdiBag Flex-Height Carrier",
+        "price": 94.0
+      },
+      {
+        "sku": "ACC-CAR-015",
+        "brand": "Morilot",
+        "name": "Breathable Mesh Pet Travel Bag",
+        "price": 36.99
+      }
+]
