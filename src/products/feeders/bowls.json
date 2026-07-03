@@ -21,7 +21,10 @@
         "sku": "FED-BOW-004",
         "brand": "Loving Pets",
         "name": "Bella Bowl Stainless Steel",
-        "price": 6.49
+        "price": 6.49,
+        "onsale": true,
+        "off": 40,
+        "newprice": 3.89
       },
       {
         "sku": "FED-BOW-005",

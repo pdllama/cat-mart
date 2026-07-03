@@ -102,6 +102,9 @@
         "brand": "Pioneer Pet",
         "name": "SmartCat All-Natural Clumping Grass Litter",
         "price": 26.99,
-        "mass": 4530
+        "mass": 4530,
+        "onsale": true,
+        "off": 20,
+        "newprice": 21.49
       }
 ]

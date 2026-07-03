@@ -11,7 +11,10 @@
         "brand": "TropiClean",
         "name": "Fresh Breath No-Brushing Dental Gel",
         "price": 9.49,
-        "volume": 0.059
+        "volume": 0.059,
+        "onsale": true,
+        "off": 50,
+        "newprice": 4.75
       },
       {
         "sku": "HYG-DEN-003",

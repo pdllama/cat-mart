@@ -39,7 +39,10 @@
         "sku": "ACC-CAR-007",
         "brand": "Texsens",
         "name": "Innovative Bubble Backpack Carrier",
-        "price": 39.99
+        "price": 39.99,
+        "onsale": true,
+        "off": 30,
+        "newprice": 27.99
       },
       {
         "sku": "ACC-CAR-008",

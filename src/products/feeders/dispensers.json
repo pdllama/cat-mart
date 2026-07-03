@@ -55,7 +55,10 @@
         "sku": "FED-DIS-009",
         "brand": "Trixie",
         "name": "Activity Strategy Game 5-in-1 Fun Board",
-        "price": 29.99
+        "price": 29.99,
+        "onsale": true,
+        "off": 25,
+        "newprice": 22.49
       },
       {
         "sku": "FED-DIS-010",

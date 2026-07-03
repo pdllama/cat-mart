@@ -28,7 +28,10 @@
     "sku": "FUR-BED-005",
     "brand": "Armarkat",
     "name": "Cubble Bed Ultra Plush and Soft",
-    "price": 27.0
+    "price": 27,
+    "onsale": true,
+    "off": 30,
+    "newprice": 18.99
     },
     {
     "sku": "FUR-BED-006",

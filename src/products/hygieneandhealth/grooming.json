@@ -89,6 +89,9 @@
         "sku": "HYG-GRO-015",
         "brand": "JW Pet",
         "name": "Gripsoft Cat Flea Fine Comb",
-        "price": 6.99
+        "price": 6.99,
+        "onsale": true,
+        "off": 60,
+        "newprice": 2.79
       }
 ]

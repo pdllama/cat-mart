@@ -69,7 +69,10 @@
         "sku": "LIT-BOX-012",
         "brand": "Tuft & Paw",
         "name": "Cove Modern High-Sided Litter Box",
-        "price": 199.0
+        "price": 199,
+        "onsale": true,
+        "off": 25,
+        "newprice": 148.99 
       },
       {
         "sku": "LIT-BOX-013",

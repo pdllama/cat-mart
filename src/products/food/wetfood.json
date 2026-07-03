@@ -25,7 +25,10 @@
         "brand": "Purina Fancy Feast",
         "name": "Classic Paté Seafood Feast (Pack of 24)",
         "price": 19.2,
-        "mass": 2040
+        "mass": 2040,
+        "onsale": true,
+        "off": 40,
+        "newprice": 11.49
       },
       {
         "sku": "FOO-WET-005",

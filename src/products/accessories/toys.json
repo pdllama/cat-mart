@@ -48,7 +48,10 @@
         "sku": "ACC-TOY-008",
         "brand": "OurPets",
         "name": "Play-N-Squeak Mouse Hunter",
-        "price": 5.49
+        "price": 5.49,
+        "onsale": true,
+        "off": 10,
+        "newprice": 4.94
       },
       {
         "sku": "ACC-TOY-009",

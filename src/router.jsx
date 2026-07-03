@@ -3,6 +3,8 @@ import { Box } from "@mui/material";
 import Nav from "./partials/nav";
 import Footer from "./partials/footer";
 import home from "./routes/home";
+import shop from "./routes/shop";
+import cart from "./routes/cart";
 import unknown from "./routes/unknown";
 
 // Final wrapper connecting navbar and footer, and also another wrapper to ensure it displays correctly.
@@ -28,6 +30,8 @@ function Router() {
             id: "root",
             children: [
                 home,
+                shop,
+                cart,
                 unknown
             ]
         }

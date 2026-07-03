@@ -18,7 +18,10 @@
         "brand": "Temptations",
         "name": "Classic Tasty Chicken Flavor Crunchy Treats",
         "price": 3.79,
-        "mass": 180
+        "mass": 180,
+        "onsale": true,
+        "off": 50,
+        "newprice": 1.9
       },
       {
         "sku": "FOO-TRT-004",

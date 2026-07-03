@@ -33,7 +33,10 @@
         "sku": "FUR-TRE-006",
         "brand": "Vesper",
         "name": "Cat Furniture High Base Walnut Tower",
-        "price": 124.99
+        "price": 124.99,
+        "onsale": true,
+        "off": 20,
+        "newprice": 99.99
       },
       {
         "sku": "FUR-TRE-007",

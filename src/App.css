@@ -1,6 +1,10 @@
 
 @import "tailwindcss";
 
+@theme {
+  --breakpoint-xs: 30rem;
+}
+
 .nav-footer-wrapper {
   min-height: 100vh;
   margin: 0;
