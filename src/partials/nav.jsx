@@ -1,16 +1,23 @@
 import './nav.css';
 import {Box, Typography, TextField, Button} from '@mui/material';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import SearchIcon from '@mui/icons-material/Search';
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 import MenuIcon from '@mui/icons-material/Menu';
 import { useNavigate } from 'react-router';
+import { useCookies } from "react-cookie";
 
 export default function Nav({}) {
     const navigate = useNavigate()
+    const [cookies, setCookie, removeCookie] = useCookies(['app']);
 
     const [shopModal, setShopModal] = useState(false)
     const [navMenu, setNavMenu] = useState(false)
+
+    useEffect(() => {
+        // setCookie("cart", [...(cookies.cart ? cookies.cart : []), {sku: "FOO-WET-012", qty: 2}], {path: "/", maxAge: 7*24*60*60*1000})
+
+    }, [])
 
     return (
         <Box className="flex flex-row justify-center items-center nav-outer relative ">
@@ -29,7 +36,7 @@ export default function Nav({}) {
                         '& .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline': {
                             borderColor: 'var(--tertiary)',
                         },
-                        '& .MuiInputBase-input': {paddingX: "20px", border: 'none', borderRadius: '4px', fontFamily: 'var(--main-font)'},
+                        '& .MuiInputBase-input': {paddingX: {md:"20px", sm: "10px"}, border: 'none', borderRadius: '4px', fontFamily: 'var(--main-font)'},
                         '& .MuiOutlinedInput-input': {height: '12px'}
                     }}
                     slotProps={{
@@ -39,7 +46,7 @@ export default function Nav({}) {
                     }}
                 />
             </Box>
-            <Box className="flex h-full justify-end items-center text-3xl gap-4 p-3">
+            <Box className="flex h-full justify-end items-center text-3xl gap-2 lg:gap-4 p-3">
                 <div className="flex justify-center items-center flex-col h-full">
                 <Button 
                     variant="text" 
@@ -51,10 +58,10 @@ export default function Nav({}) {
                 </div>
                 <Button 
                     variant="text" 
-                    sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", fontFamily: "var(--main-font)", color: "var(--tertiary)", [theme.breakpoints.down('tablet')]: {display: 'none'}}})}
+                    sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", fontFamily: "var(--main-font)", color: "var(--tertiary)", [theme.breakpoints.down('tablet')]: {display: 'none'}, textWrap: "nowrap"}})}
                     onClick={() => navigate('/about')}
                 >
-                    About
+                    About Us
                 </Button>
                 <Button variant="text" sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", fontFamily: "var(--main-font)", color: "var(--tertiary)", [theme.breakpoints.down('tablet')]: {display: 'none'}}})} 
                     onClick={() => navigate('/policy')}    
@@ -105,10 +112,10 @@ export default function Nav({}) {
                 </Button>
                 <Button 
                     variant="text" 
-                    sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", fontFamily: "var(--main-font)", color: "white"}})}
+                    sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", fontFamily: "var(--main-font)", color: "white", textWrap: "nowrap"}})}
                     onClick={() => {setNavMenu(false); navigate('/about');}}
                 >
-                    About
+                    About Us
                 </Button>
                 <Button variant="text" sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", fontFamily: "var(--main-font)", color: "white"}})}
                     onClick={() => {setNavMenu(false); navigate('/policy');}}

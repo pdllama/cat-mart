@@ -1,34 +1,33 @@
-import { useEffect, useState } from "react"
+import { useEffect, useState, useTransition } from "react"
 import { useNavigate, useParams, useLocation } from "react-router"
 import { cat_labels, categories, category_sub_categories, get_category_key, get_product_list, get_subcategory_key, sub_cat_labels, sub_categories } from "../app/utils";
-import { Breadcrumbs } from "@mui/material";
+import { Breadcrumbs, CircularProgress } from "@mui/material";
 import ProductCard from "../components/product/productcard";
 
 function Shop({}) {
     const params = useParams()
     const location = useLocation();
     const navigate = useNavigate()
-    const [render, setRender] = useState(false)
     const [errorParams, setErrorParams] = useState(false)
     const [totalList, setTotalList] = useState(null)
+    const [pendingList, setPendingList] = useState(false)
     const {category, subcategory} = params;
 
     const categoryKey = category && get_category_key(category);
     const subCategoryKey = subcategory && get_subcategory_key(subcategory);
 
     useEffect(() => {
+        setPendingList(true)
         if (category && !Object.values(categories).includes(category)) {
             setErrorParams(true);
         } else if (subcategory && !category_sub_categories[categoryKey].includes(subCategoryKey)) {
             setErrorParams(true);
         } else {
-            get_product_list(category, subcategory).then(list => setTotalList(list));
+            get_product_list(category, subcategory).then(list => {setTotalList(list);setPendingList(false)});
         }
-        setRender(true)
     }, [location.pathname])
 
     return (
-        !render ? <></> : 
         errorParams ? 
         <div className="w-full flex flex-col items-center py-20">
             <p className="font-bold text-3xl text-tertiary">There was an error with the category filters</p>
@@ -70,9 +69,11 @@ function Shop({}) {
                     <p className="text-2xl text-black">Filters</p>
                 </div>
                 <div className="size-full flex flex-col px-2 gap-2">
-                    {totalList && <div className="flex"><p className="text-sm text-secondary italic">{totalList.length} results</p></div>}
-                    <div className="size-full flex flex-wrap gap-2">
-                    {totalList !== null && totalList.map((product) => {
+                    {totalList && !pendingList && <div className="flex"><p className="text-sm text-secondary italic">{totalList.length} results</p></div>}
+                    <div className={`size-full flex flex-wrap gap-2 ${pendingList ? "justify-center" : ""}`}>
+                    { !totalList || pendingList ?
+                        <CircularProgress size={64} sx={{color: "var(--tertiary)"}}/> :
+                    totalList.map((product) => {
                         return <ProductCard sku={product.sku} productData={product}/>
                     })}
                     </div>
