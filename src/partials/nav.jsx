@@ -26,7 +26,7 @@ export default function Nav({}) {
                 <a href="/"><h2 className="text-tertiary font-bold text-5xl" >CatMart</h2></a>
             </Box>
             <Box className="flex size-full px-0 md:px-[10px] justify-center items-center max-xs:hidden">
-                <TextField 
+                {/* <TextField 
                     className=" w-full border-secondary"
                     sx={{
                         '& .MuiOutlinedInput-notchedOutline': {
@@ -44,13 +44,16 @@ export default function Nav({}) {
                             startAdornment: <SearchIcon/>
                         }
                     }}
-                />
+                /> */}
             </Box>
             <Box className="flex h-full justify-end items-center text-3xl gap-2 lg:gap-4 p-3">
                 <div className="flex justify-center items-center flex-col h-full">
                 <Button 
                     variant="text" 
-                    sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", height: '100%', fontFamily: "var(--main-font)", color: "var(--tertiary)", [theme.breakpoints.down('tablet')]: {display: 'none'}}})}
+                    sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", height: '100%', fontFamily: "var(--main-font)", color: "var(--tertiary)", 
+                        // [theme.breakpoints.down('tablet')]: {display: 'none'}
+                        [theme.breakpoints.down('sm')]: {display: 'none'}
+                    }})}
                     onClick={() => navigate('/shop')}
                 >
                     Shop
@@ -58,28 +61,41 @@ export default function Nav({}) {
                 </div>
                 <Button 
                     variant="text" 
-                    sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", fontFamily: "var(--main-font)", color: "var(--tertiary)", [theme.breakpoints.down('tablet')]: {display: 'none'}, textWrap: "nowrap"}})}
+                    sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", fontFamily: "var(--main-font)", color: "var(--tertiary)", textWrap: "nowrap", 
+                        // [theme.breakpoints.down('tablet')]: {display: 'none'}
+                        [theme.breakpoints.down('sm')]: {display: 'none'}
+                    }})}
                     onClick={() => navigate('/about')}
                 >
                     About Us
                 </Button>
-                <Button variant="text" sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", fontFamily: "var(--main-font)", color: "var(--tertiary)", [theme.breakpoints.down('tablet')]: {display: 'none'}}})} 
+                <Button variant="text" sx={(theme) => ({'&.MuiButtonBase-root': {fontSize: "20px", fontFamily: "var(--main-font)", color: "var(--tertiary)", 
+                    [theme.breakpoints.down('sm')]: {display: 'none'}
+                }})} 
                     onClick={() => navigate('/policy')}    
                 >
                     Policy
                 </Button>
-                <Button variant="text" className="h-full" sx={(theme) => ({'&.MuiButtonBase-root': {[theme.breakpoints.down('tablet')]: {display: 'none'}}})}
+                <Button variant="text" className="h-full relative" 
+                    // sx={(theme) => ({'&.MuiButtonBase-root': {[theme.breakpoints.down('tablet')]: {display: 'none'}}})}
+                    sx={(theme) => ({'&.MuiButtonBase-root': {[theme.breakpoints.down('sm')]: {display: 'none'}}})}
                     onClick={() => navigate('/cart')}    
                 >
                     <ShoppingCartIcon fontSize="large" sx={{color: "var(--tertiary)"}}/>
+                    {cookies.cart && cookies.cart.length > 0 &&
+                        <div className="absolute h-[20px] w-[20px] bg-blue-600 right-[8px] bottom-[3px] rounded-[50%] flex justify-center items-center">
+                            <p className="text-sm text-white">{cookies.cart.length}</p>
+                        </div>
+                    }
                 </Button>
-                <Button variant="text" className="h-full" sx={{"&.MuiButtonBase-root": {display: {tablet: 'none'}}}} onClick={() => setNavMenu(!navMenu)}>
-                    <MenuIcon fontSize="large" sx={{color: "var(--tertiary)"}}/>
+                <Button variant="text" className="h-full" sx={{"&.MuiButtonBase-root": {display: {sm: 'none'}}}} onClick={() => setNavMenu(!navMenu)}>
+                    <MenuIcon fontSize="large" sx={{color: "var(--tertiary)", position: 'relative'}}/>
+                    
                 </Button>
             </Box>
             </div>
-            <div className={`absolute w-screen h-[120px] xs:h-[50px] bg-secondary z-10 flex flex-col justify-center items-center gap-2 p-1 transition-[top] ${!navMenu ? "top-[-100%]" : "top-[100%]"} xs:pt-0 md:hidden`}>
-                <TextField 
+            <div className={`absolute w-screen //h-[120px] //xs:h-[50px] bg-secondary z-10 flex flex-col justify-center items-center gap-2 p-1 transition-[top] ${!navMenu ? "top-[-100%]" : "top-[100%]"} xs:pt-0 ssm:hidden`}>
+                {/* <TextField 
                     className=" w-9/10 border-secondary xs:invisible xs:h-0 xs:p-0"
                     sx={(theme) => ({
                         '& .MuiOutlinedInput-notchedOutline': {
@@ -101,7 +117,7 @@ export default function Nav({}) {
                             startAdornment: <SearchIcon className="text-white"/>
                         }
                     }}
-                />
+                /> */}
                 <div className="flex justify-center gap-2 w-full">
                 <Button 
                     variant="text" 

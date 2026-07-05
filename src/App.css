@@ -3,6 +3,7 @@
 
 @theme {
   --breakpoint-xs: 30rem;
+  --breakpoint-ssm: 600px;
 }
 
 .nav-footer-wrapper {
@@ -44,5 +45,9 @@
 
 .bg-tertiary {
   background-color: var(--tertiary);
+}
+
+.hover-bg-secondary:hover {
+  background-color: var(--secondary);
 }
 

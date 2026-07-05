@@ -3,6 +3,7 @@
         "sku": "FOO-WET-001",
         "brand": "Tiki Cat",
         "name": "Luau Succulent Chicken Recipe (Pack of 12)",
+        "foodType": "chicken",
         "price": 21.6,
         "mass": 960
       },
@@ -10,6 +11,7 @@
         "sku": "FOO-WET-002",
         "brand": "Weruva",
         "name": "Cats in the Kitchen Funk in the Trunk Pumpkin & Chicken",
+        "foodType": "chicken",
         "price": 1.85,
         "mass": 90
       },
@@ -17,6 +19,7 @@
         "sku": "FOO-WET-003",
         "brand": "Royal Canin",
         "name": "Feline Care Nutrition Intense Beauty Gravy (Can)",
+        "foodType": "chicken",
         "price": 2.2,
         "mass": 85
       },
@@ -24,6 +27,7 @@
         "sku": "FOO-WET-004",
         "brand": "Purina Fancy Feast",
         "name": "Classic Paté Seafood Feast (Pack of 24)",
+        "foodType": "seafood",
         "price": 19.2,
         "mass": 2040,
         "onsale": true,
@@ -34,6 +38,7 @@
         "sku": "FOO-WET-005",
         "brand": "Hill's Science Diet",
         "name": "Adult Tender Chicken Chunks in Gravy Pouches",
+        "foodType": "chicken",
         "price": 1.95,
         "mass": 80
       },
@@ -41,6 +46,7 @@
         "sku": "FOO-WET-006",
         "brand": "Wellness",
         "name": "Complete Health Grain-Free Turkey Paté",
+        "foodType": "turkey",
         "price": 2.45,
         "mass": 156
       },
@@ -48,6 +54,7 @@
         "sku": "FOO-WET-007",
         "brand": "Blue Buffalo",
         "name": "Tastefuls Spoonless Singles Salmon Paté (Twin-Pack)",
+        "foodType": "seafood",
         "price": 1.79,
         "mass": 74
       },
@@ -55,6 +62,7 @@
         "sku": "FOO-WET-008",
         "brand": "Applaws",
         "name": "Chicken Breast with Duck in Jelly (Can)",
+        "foodType": "chicken",
         "price": 1.99,
         "mass": 70
       },
@@ -62,6 +70,7 @@
         "sku": "FOO-WET-009",
         "brand": "Merrick",
         "name": "Purrfect Bistro Bon Appetit Beef Gravy Liquid Topper",
+        "foodType": "beef",
         "price": 1.49,
         "mass": 85
       },
@@ -69,6 +78,7 @@
         "sku": "FOO-WET-010",
         "brand": "Ziwi Peak",
         "name": "Canned Lamb Recipe Moisture-Rich Wet Food",
+        "foodType": "lamb",
         "price": 4.5,
         "mass": 185
       },
@@ -76,6 +86,7 @@
         "sku": "FOO-WET-011",
         "brand": "Nulo",
         "name": "Freestyle Silky Mousse Chicken & Duck Pouches",
+        "foodType": "chicken",
         "price": 1.65,
         "mass": 80
       },
@@ -83,6 +94,7 @@
         "sku": "FOO-WET-012",
         "brand": "Sheba",
         "name": "Perfect Portions Seafood Paté Variety Pack (24ct)",
+        "foodType": "seafood",
         "price": 22.48,
         "mass": 1800
       },
@@ -90,6 +102,7 @@
         "sku": "FOO-WET-013",
         "brand": "Hound & Gatos",
         "name": "98% Real Pork Grain-Free Wet Cat Food",
+        "foodType": "pork",
         "price": 2.75,
         "mass": 156
       },
@@ -97,6 +110,7 @@
         "sku": "FOO-WET-014",
         "brand": "Lotus",
         "name": "Just Juicy Chicken Stew for Cats",
+        "foodType": "chicken",
         "price": 2.99,
         "mass": 150
       },
@@ -104,6 +118,7 @@
         "sku": "FOO-WET-015",
         "brand": "Fussie Cat",
         "name": "Premium Tuna with Salmon in Aspic Canned Food",
+        "foodType": "seafood",
         "price": 1.55,
         "mass": 80
       }

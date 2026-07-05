@@ -3,6 +3,7 @@
         "sku": "HYG-SHO-001",
         "brand": "Earthbath",
         "name": "All Natural Oatmeal & Aloe Shampoo",
+        "productType": "shampoo",
         "price": 11.99,
         "volume": 0.472
       },
@@ -10,6 +11,7 @@
         "sku": "HYG-SHO-002",
         "brand": "TropiClean",
         "name": "Waterless Dander Reducing Foam Shampoo",
+        "productType": "shampoo",
         "price": 8.99,
         "volume": 0.218
       },
@@ -17,6 +19,7 @@
         "sku": "HYG-SHO-003",
         "brand": "Veterinary Formula",
         "name": "Clinical Care Antiseptic Medicated Shampoo",
+        "productType": "shampoo",
         "price": 13.49,
         "volume": 0.473
       },
@@ -24,6 +27,7 @@
         "sku": "HYG-SHO-004",
         "brand": "Burt's Bees",
         "name": "Tearless Kitten Fluffy Shampoo with Honey",
+        "productType": "shampoo",
         "price": 7.49,
         "volume": 0.296
       },
@@ -31,6 +35,7 @@
         "sku": "HYG-SHO-005",
         "brand": "John Paul Pet",
         "name": "Oatmeal Conditioning Spray Leave-In",
+        "productType": "conditioner",
         "price": 10.99,
         "volume": 0.236
       },
@@ -38,6 +43,7 @@
         "sku": "HYG-SHO-006",
         "brand": "Dechra",
         "name": "MalAcetic Antifungal/Antibacterial Shampoo",
+        "productType": "shampoo",
         "price": 21.99,
         "volume": 0.355
       },
@@ -45,6 +51,7 @@
         "sku": "HYG-SHO-007",
         "brand": "Wahl",
         "name": "Lavender Chamomile No-Rinse Waterless Foam",
+        "productType": "shampoo",
         "price": 6.99,
         "volume": 0.21
       },
@@ -52,6 +59,7 @@
         "sku": "HYG-SHO-008",
         "brand": "Espree",
         "name": "Natural Silky Cat Protein Shampoo",
+        "productType": "shampoo",
         "price": 9.99,
         "volume": 0.355
       },
@@ -59,6 +67,7 @@
         "sku": "HYG-SHO-009",
         "brand": "HyLyt",
         "name": "Hypoallergenic Moisturizing Cream Rinse",
+        "productType": "moisturizer",
         "price": 16.5,
         "volume": 0.237
       },
@@ -66,6 +75,7 @@
         "sku": "HYG-SHO-010",
         "brand": "Virbac",
         "name": "EctoSoothe 3x Shampoo",
+        "productType": "shampoo",
         "price": 18.99,
         "volume": 0.355
       },
@@ -73,6 +83,7 @@
         "sku": "HYG-SHO-011",
         "brand": "Pet Head",
         "name": "Furtastic Deep Conditioning Cat Wash",
+        "productType": "conditioner",
         "price": 12.99,
         "volume": 0.3
       },
@@ -80,6 +91,7 @@
         "sku": "HYG-SHO-012",
         "brand": "Davis",
         "name": "Davis Degreaser Deep Clean Pet Shampoo",
+        "productType": "shampoo",
         "price": 14.95,
         "volume": 0.473
       },
@@ -87,6 +99,7 @@
         "sku": "HYG-SHO-013",
         "brand": "Douxo",
         "name": "S3 CALM Skin Cleansing Hydrating Mousse",
+        "productType": "moisturizer",
         "price": 27.99,
         "volume": 0.15
       },
@@ -94,6 +107,7 @@
         "sku": "HYG-SHO-014",
         "brand": "Warren London",
         "name": "Essential Hydrating Butter Leave-in Conditioner",
+        "productType": "conditioner",
         "price": 13.99,
         "mass": 240
       }

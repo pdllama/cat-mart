@@ -12,7 +12,7 @@ function NavFooterWrapper() {
     return (
     <Box className="flex flex-col justify-center items-center min-h-screen m-0">
         <Nav/>
-        <Box className="flex grow w-screen">
+        <Box className="flex grow w-screen h-full">
         <Outlet/>
         </Box>
         <Footer/>

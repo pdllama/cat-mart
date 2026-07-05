@@ -3,18 +3,21 @@
         "sku": "HYG-MED-001",
         "brand": "Frontline",
         "name": "Plus Flea & Tick Topical (3 Doses)",
+        "productType": "flea & Tick",
         "price": 39.99
       },
       {
         "sku": "HYG-MED-002",
         "brand": "Bayer Advantage",
         "name": "II Flea Prevention Large Cat (4 Doses)",
+        "productType": "flea & Tick",
         "price": 52.99
       },
       {
         "sku": "HYG-MED-003",
         "brand": "HomeoPet",
         "name": "Feline Anxiety Relief Organic Drops",
+        "productType": "mental Health",
         "price": 12.99,
         "volume": 0.015
       },
@@ -22,6 +25,7 @@
         "sku": "HYG-MED-004",
         "brand": "VetriScience",
         "name": "Lysine Plus Immune System Chews",
+        "productType": "vitamins",
         "price": 14.5,
         "mass": 150
       },
@@ -29,12 +33,14 @@
         "sku": "HYG-MED-005",
         "brand": "Nutramax",
         "name": "Cosequin Joint Health Capsules (60ct)",
+        "productType": "antibiotics & Treatment",
         "price": 19.95
       },
       {
         "sku": "HYG-MED-006",
         "brand": "Tomlyn",
         "name": "Laxatone Hairball Lubricant Gel Maple Flavour",
+        "productType": "hairball",
         "price": 9.99,
         "mass": 120
       },
@@ -42,6 +48,7 @@
         "sku": "HYG-MED-007",
         "brand": "Zymox",
         "name": "Otic Ear Solutions with 1% Hydrocortisone",
+        "productType": "antibiotics & Treatment",
         "price": 21.49,
         "volume": 0.037
       },
@@ -49,6 +56,7 @@
         "sku": "HYG-MED-008",
         "brand": "PetAlive",
         "name": "Homeopathic Remedy UTI Treatment",
+        "productType": "antibiotics & Treatment",
         "price": 34.95,
         "mass": 29
       },
@@ -56,12 +64,14 @@
         "sku": "HYG-MED-009",
         "brand": "Feliway",
         "name": "Classic Calming Pheromone Diffuser Kit",
+        "productType": "mental Health",
         "price": 29.99
       },
       {
         "sku": "HYG-MED-010",
         "brand": "Terramycin",
         "name": "Ophthalmic Antibiotic Eye Ointment",
+        "productType": "antibiotics & Treatment",
         "price": 22.5,
         "mass": 3.5
       },
@@ -69,6 +79,7 @@
         "sku": "HYG-MED-011",
         "brand": "Nutri-Vet",
         "name": "Multi-Vitamins Salmon Flavor Paste",
+        "productType": "vitamins",
         "price": 8.99,
         "mass": 85
       },
@@ -76,6 +87,7 @@
         "sku": "HYG-MED-012",
         "brand": "Pet Naturals",
         "name": "Calming Behavioral Supplement Chews (30ct)",
+        "productType": "mental Health",
         "price": 6.99,
         "mass": 45
       },
@@ -83,6 +95,7 @@
         "sku": "HYG-MED-013",
         "brand": "NaturVet",
         "name": "Digestive Enzymes Pre & Probiotics Powder",
+        "productType": "antibiotics & Treatment",
         "price": 15.99,
         "mass": 114
       },
@@ -90,6 +103,7 @@
         "sku": "HYG-MED-014",
         "brand": "Bacitracin",
         "name": "Curad First Aid Topical Antibiotic Gel",
+        "productType": "antibiotics & Treatment",
         "price": 5.99,
         "mass": 14
       },
@@ -97,6 +111,7 @@
         "sku": "HYG-MED-015",
         "brand": "Sentry",
         "name": "Capguard Flea Oral Treatment Tablet (6ct)",
+        "productType": "flea & Tick",
         "price": 24.99
       }
 ]

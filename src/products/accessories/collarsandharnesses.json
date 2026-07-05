@@ -3,90 +3,105 @@
         "sku": "ACC-COL-001",
         "brand": "Kittyrama",
         "name": "Award-Winning Silicone Cat Collar",
+        "productType": "collar",
         "price": 14.99
       },
       {
         "sku": "ACC-COL-002",
         "brand": "Puppia",
         "name": "Soft Mesh Cat Harness",
+        "productType": "harness",
         "price": 18.5
       },
       {
         "sku": "ACC-COL-003",
         "brand": "Rabbitgoo",
         "name": "Escape Proof Cat Harness and Leash Set",
+        "productType": "harness",
         "price": 16.99
       },
       {
         "sku": "ACC-COL-004",
         "brand": "Rogz",
         "name": "Catz Alleycat Breakaway Collar",
+        "productType": "collar",
         "price": 8.99
       },
       {
         "sku": "ACC-COL-005",
         "brand": "PetSafe",
         "name": "Come With Me Kitty Harness",
+        "productType": "harness",
         "price": 15.97
       },
       {
         "sku": "ACC-COL-006",
         "brand": "Red Dingo",
         "name": "Classic Reflective Cat Collar",
+        "productType": "collar",
         "price": 9.49
       },
       {
         "sku": "ACC-COL-007",
         "brand": "Pidan",
         "name": "Adjustable Silk Breakaway Collar",
+        "productType": "collar",
         "price": 12.0
       },
       {
         "sku": "ACC-COL-008",
         "brand": "GoTags",
         "name": "Personalized Embroidered Breakaway Collar",
+        "productType": "collar",
         "price": 13.95
       },
       {
         "sku": "ACC-COL-009",
         "brand": "Supakit",
         "name": "Luxury Leather Breakaway Cat Collar",
+        "productType": "collar",
         "price": 39.0
       },
       {
         "sku": "ACC-COL-010",
         "brand": "Sleepypod",
         "name": "Martingale Cat Harness",
+        "productType": "harness",
         "price": 34.99
       },
       {
         "sku": "ACC-COL-011",
         "brand": "Yizhi Miaow",
         "name": "Escape Proof Jacket Harness",
+        "productType": "harness",
         "price": 14.88
       },
       {
         "sku": "ACC-COL-012",
         "brand": "Country Brook Design",
         "name": "Martingale Cat Collar with Bell",
+        "productType": "collar",
         "price": 7.99
       },
       {
         "sku": "ACC-COL-013",
         "brand": "Nite Ize",
         "name": "Nite Meow LED Light-Up Collar",
+        "productType": "collar",
         "price": 19.99
       },
       {
         "sku": "ACC-COL-014",
         "brand": "Beastie Bands",
         "name": "Soft Neoprene Cut-to-Fit Collar",
+        "productType": "collar",
         "price": 6.5
       },
       {
         "sku": "ACC-COL-015",
         "brand": "Coastal Pet",
         "name": "Safe Cat Snag-Proof Collar",
+        "productType": "collar",
         "price": 5.99
       }
 ]

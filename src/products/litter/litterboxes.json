@@ -3,72 +3,84 @@
         "sku": "LIT-BOX-001",
         "brand": "Litter-Robot",
         "name": "Litter-Robot 4 Automatic Self-Cleaning Box",
+        "features": ["self-cleaning"],
         "price": 699.0
       },
       {
         "sku": "LIT-BOX-002",
         "brand": "Catit",
         "name": "AirSift Hooded Dual-Opening Pan",
+        "features": [],
         "price": 26.99
       },
       {
         "sku": "LIT-BOX-003",
         "brand": "PetSafe",
         "name": "ScoopFree Crystal Self-Cleaning Litter Box",
+        "features": ["self-cleaning"],
         "price": 169.99
       },
       {
         "sku": "LIT-BOX-004",
         "brand": "Iris USA",
         "name": "Top Entry Textured High-Wall Box",
+        "features": [],
         "price": 24.99
       },
       {
         "sku": "LIT-BOX-005",
         "brand": "Nature's Miracle",
         "name": "High-Sided Durable Anti-Spray Pan",
+        "features": [],
         "price": 16.5
       },
       {
         "sku": "LIT-BOX-006",
         "brand": "Modkat",
         "name": "Flip Litter Box Suite with Scoop",
+        "features": [],
         "price": 89.95
       },
       {
         "sku": "LIT-BOX-007",
         "brand": "Van Ness",
         "name": "Enclosed Odor Control Large Box",
+        "features": [],
         "price": 18.99
       },
       {
         "sku": "LIT-BOX-008",
         "brand": "Purina Tidy Cats",
         "name": "Breeze Litter System Starter Kit",
+        "features": [],
         "price": 39.99
       },
       {
         "sku": "LIT-BOX-009",
         "brand": "Pet Mate",
         "name": "Booda Clean Step Dome Enclosure",
+        "features": [],
         "price": 42.0
       },
       {
         "sku": "LIT-BOX-010",
         "brand": "Luuup",
         "name": "Modern Minimalist Sifting Litter Box",
+        "features": [],
         "price": 45.0
       },
       {
         "sku": "LIT-BOX-011",
         "brand": "Omega Paw",
         "name": "Roll N' Clean Self-Sifting Litter Box",
+        "features": [],
         "price": 36.99
       },
       {
         "sku": "LIT-BOX-012",
         "brand": "Tuft & Paw",
         "name": "Cove Modern High-Sided Litter Box",
+        "features": [],
         "price": 199,
         "onsale": true,
         "off": 25,
@@ -78,18 +90,21 @@
         "sku": "LIT-BOX-013",
         "brand": "Frisco",
         "name": "Basic Open-Top Ergonomic Litter Pan",
+        "features": [],
         "price": 7.99
       },
       {
         "sku": "LIT-BOX-014",
         "brand": "IKITCHEN",
         "name": "Stainless Steel Non-Stick Metal Litter Pan",
+        "features": [],
         "price": 32.99
       },
       {
         "sku": "LIT-BOX-015",
         "brand": "Travel Cat",
         "name": "Foldable Collapsible Cat Litter Box",
+        "features": [],
         "price": 14.99
       }
 ]

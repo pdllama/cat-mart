@@ -1,4 +1,4 @@
-import { Card, CircularProgress, Button, LinearProgress } from "@mui/material";
+import { Card, CircularProgress, Button, LinearProgress, Snackbar } from "@mui/material";
 import { useEffect, useState, useTransition } from "react";
 import { get_product_image_link, get_product_json } from "../../app/utils";
 import AddIcon from '@mui/icons-material/Add';
@@ -13,6 +13,8 @@ export default function ProductCard({sku, productData=null, width="200px", heigh
     const [hovered, setHovered] = useState(false)
     const [cartAddTransition, startCartAddTransition] = useTransition(); // when youre going from qty 0 to qty 1
     const [cartQtyTransition, startCartQtyTransition] = useTransition(); // when youre going from other qtys
+    const [noti, setNoti] = useState(false)
+    const [noti2, setNoti2] = useState(false)
 
     useEffect(() => {
         if (!productData) {
@@ -28,7 +30,7 @@ export default function ProductCard({sku, productData=null, width="200px", heigh
 
     const product = productData ? productData : productState;
 
-    const itemInCart = cookies.cart !== undefined && cookies.cart.filter(i => i.sku === product.sku)[0]
+    const itemInCart = (cookies.cart !== undefined && product) && cookies.cart.filter(i => i.sku === product.sku)[0]
     const cartQty = itemInCart ? itemInCart.qty : 0
 
     return (
@@ -79,8 +81,9 @@ export default function ProductCard({sku, productData=null, width="200px", heigh
                                 sx={{"&.MuiButtonBase-root": {backgroundColor: "var(--primary)", borderRadius: "50%", padding: "0.25rem", minWidth: 0, width: "1.5rem", height: "1.5rem", opacity: cartQtyTransition? 0.2 : 1}}}
                                 onClick={(e) => {
                                     e.stopPropagation();
+                                    const removeFromCart = cartQty === 1
                                     startCartQtyTransition(() => {
-                                        if (cartQty === 1 && cookies.cart.length === 1) {
+                                        if (removeFromCart && cookies.cart.length === 1) {
                                             removeCookie("cart")
                                         } else {
                                             setCookie(
@@ -98,6 +101,9 @@ export default function ProductCard({sku, productData=null, width="200px", heigh
                                             )
                                         }
                                     })
+                                    if (removeFromCart) {
+                                        setNoti2(true)
+                                    }
                                 }}
                             >
                                <RemoveIcon sx={{width: "1rem", color: "var(--secondary)"}}/>
@@ -110,7 +116,8 @@ export default function ProductCard({sku, productData=null, width="200px", heigh
                             sx={{"&.MuiButtonBase-root": {backgroundColor: "var(--primary)", borderRadius: "50%", padding: "0.25rem", minWidth: 0, width: "1.5rem", height: "1.5rem", visibility: cartQty === qtyLimit ? 'hidden' : "visible", opacity: cartQtyTransition? 0.2 : 1}}}
                             onClick={(e) => {
                                 e.stopPropagation();
-                                const transitionFunc = cartQty === 0 ? startCartAddTransition : startCartQtyTransition
+                                const firstAdd = cartQty === 0
+                                const transitionFunc = firstAdd ? startCartAddTransition : startCartQtyTransition
                                 transitionFunc(() => {
                                     setCookie(
                                         "cart", 
@@ -119,18 +126,21 @@ export default function ProductCard({sku, productData=null, width="200px", heigh
                                                 if (i.sku === product.sku) {i.qty++}
                                                 return i
                                             }) : 
-                                            [...cookies.cart, {sku: product.sku, qty: 1}] : 
-                                            [{sku: product.sku, qty: 1}]
+                                            [...cookies.cart, {sku: product.sku, price: product.newprice ? product.newprice : product.price, qty: 1}] : 
+                                            [{sku: product.sku, price: product.newprice ? product.newprice : product.price, qty: 1}]
                                         , 
                                         {path: "/", maxAge: 7*24*60*60*1000}
                                     )
                                 })
+                                if (firstAdd) {
+                                    setNoti(true)
+                                }
                             }}
                         >
                             {(cartQty != qtyLimit && !cartAddTransition) && <AddIcon sx={{width: "1rem", color: "var(--secondary)"}}/>}
                             {(cartAddTransition) && <div className="size-full"><CircularProgress size={16} sx={{color: "var(--secondary)"}}/></div>}
                         </Button>
-                        {cartQtyTransition && <div className="size-full absolute top-0 flex justify-center items-center"><LinearProgress indeterminate sx={{backgroundColor: "var(--secondary)", height: '4px', width: "100%"}}/> </div>}
+                        {cartQtyTransition && <div className="size-full absolute top-0 flex justify-center items-center"><LinearProgress sx={{backgroundColor: "var(--secondary)", height: '4px', width: "100%"}}/> </div>}
                         </div>
                     </div>
                 </div>
@@ -138,6 +148,18 @@ export default function ProductCard({sku, productData=null, width="200px", heigh
             </>  :
             <CircularProgress sx={{color: "var(--tertiary)"}}/>
             }
+            <Snackbar 
+                open={noti}
+                autoHideDuration={3000}
+                onClose={() => setNoti(false)}
+                message="Added to Cart!"
+            />
+            <Snackbar 
+                open={noti2}
+                autoHideDuration={3000}
+                onClose={() => setNoti2(false)}
+                message="Removed from Cart!"
+            />
         </Card>
     )
 }
