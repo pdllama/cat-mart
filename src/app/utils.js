@@ -92,7 +92,7 @@ export async function get_product_json(sku) {
     const category = get_product_category(sku);
     const subcategory = get_product_subcategory(sku);
 
-    const full_json = await fetch(`/src/products/${category}/${subcategory}.json`).then(d => d.json());
+    const full_json = await fetch(`/productfiles/${category}/${subcategory}.json`).then(d => d.json());
 
     return full_json.filter(d => d.sku === sku)[0];
 }
@@ -102,7 +102,7 @@ export async function get_product_list(category, subcategory) {
     if (!category && !subcategory) {
         for (let cKey of Object.keys(categories)) {
             for (let scKey of category_sub_categories[cKey]) {
-                const full_json = await fetch(`/src/products/${categories[cKey]}/${sub_categories[scKey]}.json`).then(d => d.json());
+                const full_json = await fetch(`/productfiles/${categories[cKey]}/${sub_categories[scKey]}.json`).then(d => d.json());
                 products = products.concat(full_json);
             }
         }
@@ -110,11 +110,11 @@ export async function get_product_list(category, subcategory) {
         const categoryKey = get_category_key(category);
         for (let scKey of category_sub_categories[categoryKey]) {
             const subcat = sub_categories[scKey];
-            const full_json = await fetch(`/src/products/${category}/${subcat}.json`).then(d => d.json());
+            const full_json = await fetch(`/productfiles/${category}/${subcat}.json`).then(d => d.json());
             products = products.concat(full_json);
         }
     } else {
-        const full_json = await fetch(`/src/products/${category}/${subcategory}.json`).then(d => d.json());
+        const full_json = await fetch(`/productfiles/${category}/${subcategory}.json`).then(d => d.json());
         products = products.concat(full_json);
     }
     return products

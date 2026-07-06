@@ -40,7 +40,7 @@ export default function ProductCard({sku, productData=null, width="200px", heigh
             onMouseEnter={() => setHovered(true)}
             onMouseLeave={() => setHovered(false)}
             onClick={() => {
-                console.log("FIRED")
+                
             }}
         >
             {
