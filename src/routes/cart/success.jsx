@@ -27,7 +27,7 @@ export default function CartSuccess({}) {
             <div className={`size-full flex flex-col items-center gap-10 p-5`}>
                 <div className="text-2xl flex items-center font-bold mb-2 h-[200px] relative">
                     <p className="z-2 text-center">We would a-purr-eciate your feedback!</p>
-                    <img src="/public/sitemedia/success-cat.png" className="h-[200px] absolute top-0 opacity-50" style={{left: "calc(50% - 86.5px)"}}/>
+                    <img src="/sitemedia/success-cat.png" className="h-[200px] absolute top-0 opacity-50" style={{left: "calc(50% - 86.5px)"}}/>
                 </div>
                 <div className="text-lg flex flex-col w-full">
                     <p>How did you find us?</p>
