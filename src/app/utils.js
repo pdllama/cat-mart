@@ -85,7 +85,7 @@ export function get_subcategory_key(product_subcategory) {
 
 
 export function get_product_image_link(sku) {
-    return `/public/products/${get_product_category(sku)}/${get_product_subcategory(sku)}/${sku}.png`
+    return `/products/${get_product_category(sku)}/${get_product_subcategory(sku)}/${sku}.png`
 }
 
 export async function get_product_json(sku) {
