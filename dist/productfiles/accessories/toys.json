@@ -1,0 +1,120 @@
+[
+    {
+        "sku": "ACC-TOY-001",
+        "brand": "Cat Dancer",
+        "name": "Original Wire Cat Toy",
+        "productType": "other",
+        "price": 2.99,
+        "mass": 20
+      },
+      {
+        "sku": "ACC-TOY-002",
+        "brand": "Yeowww!",
+        "name": "Organic Catnip Banana",
+        "productType": "catnip",
+        "price": 7.49,
+        "mass": 35
+      },
+      {
+        "sku": "ACC-TOY-003",
+        "brand": "Petstages",
+        "name": "Tower of Tracks 3-Tier Ball Toy",
+        "productType": "other",
+        "price": 11.99
+      },
+      {
+        "sku": "ACC-TOY-004",
+        "brand": "Da Bird",
+        "name": "Original Feather Teaser Wand",
+        "productType": "other",
+        "price": 14.99
+      },
+      {
+        "sku": "ACC-TOY-005",
+        "brand": "KONG",
+        "name": "Kickeroo Giraffe Catnip Toy",
+        "productType": "catnip",
+        "price": 6.99,
+        "mass": 85
+      },
+      {
+        "sku": "ACC-TOY-006",
+        "brand": "Bergan",
+        "name": "Turbo Scratcher Cat Toy",
+        "productType": "scratcher",
+        "price": 15.99
+      },
+      {
+        "sku": "ACC-TOY-007",
+        "brand": "Hexbug",
+        "name": "Nano Robotic Cat Toy",
+        "productType": "other",
+        "price": 9.99
+      },
+      {
+        "sku": "ACC-TOY-008",
+        "brand": "OurPets",
+        "name": "Play-N-Squeak Mouse Hunter",
+        "productType": "other",
+        "price": 5.49,
+        "onsale": true,
+        "off": 10,
+        "newprice": 4.94
+      },
+      {
+        "sku": "ACC-TOY-009",
+        "brand": "Catit",
+        "name": "Senses 2.0 Wellness Center",
+        "productType": "other",
+        "price": 24.99
+      },
+      {
+        "sku": "ACC-TOY-010",
+        "brand": "SmartyKat",
+        "name": "Hot Pursuit Concealed Motion Toy",
+        "productType": "other",
+        "price": 13.44
+      },
+      {
+        "sku": "ACC-TOY-011",
+        "brand": "Ethical Pets",
+        "name": "Colorful Springs 10-Pack",
+        "productType": "other",
+        "price": 3.99
+      },
+      {
+        "sku": "ACC-TOY-012",
+        "brand": "Ripple Rug",
+        "name": "Multi-Faceted Activity Play Mat",
+        "productType": "scratcher",
+        "price": 44.0
+      },
+      {
+        "sku": "ACC-TOY-013",
+        "brand": "Potaroma",
+        "name": "Flopping Fish Electric Toy",
+        "productType": "other",
+        "price": 12.99
+      },
+      {
+        "sku": "ACC-TOY-014",
+        "brand": "LickiMat",
+        "name": "Casper Enrichment Feeder Mat",
+        "productType": "other",
+        "price": 8.99
+      },
+      {
+        "sku": "ACC-TOY-015",
+        "brand": "FrolicCat",
+        "name": "Bolt Automatic Laser Toy",
+        "productType": "laser",
+        "price": 19.99
+      },
+      {
+        "sku": "ACC-TOY-016",
+        "brand": "KONG",
+        "name": "Naturals Scratch Apple Cardboard Toy",
+        "productType": "scratcher",
+        "price": 8.99
+      }
+]

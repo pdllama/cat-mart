@@ -1,0 +1,95 @@
+[
+    {
+        "sku": "FUR-TRE-001",
+        "brand": "Frisco",
+        "name": "72-inch Heavy Duty Faux Fur Cat Tree",
+        "price": 84.99
+      },
+      {
+        "sku": "FUR-TRE-002",
+        "brand": "Feandrea",
+        "name": "64-inch Multi-Level Tower with Hammock",
+        "price": 79.99
+      },
+      {
+        "sku": "FUR-TRE-003",
+        "brand": "Armarkat",
+        "name": "Classic Navy Blue Multi-Platform Tree",
+        "price": 92.5
+      },
+      {
+        "sku": "FUR-TRE-004",
+        "brand": "Go Pet Club",
+        "name": "62-inch Faux Fur Condo Furniture",
+        "price": 74.99
+      },
+      {
+        "sku": "FUR-TRE-005",
+        "brand": "Mau Pets",
+        "name": "Cento Modern Real Wooden Tree",
+        "price": 269.0
+      },
+      {
+        "sku": "FUR-TRE-006",
+        "brand": "Vesper",
+        "name": "Cat Furniture High Base Walnut Tower",
+        "price": 124.99,
+        "onsale": true,
+        "off": 20,
+        "newprice": 99.99
+      },
+      {
+        "sku": "FUR-TRE-007",
+        "brand": "Tuft & Paw",
+        "name": "Frond Sleek Minimalist Cat Tree",
+        "price": 299.0
+      },
+      {
+        "sku": "FUR-TRE-008",
+        "brand": "On2Pets",
+        "name": "Cat Condo Vibrant Multi-Tier Canopy Tree",
+        "price": 115.0
+      },
+      {
+        "sku": "FUR-TRE-009",
+        "brand": "Yaheetech",
+        "name": "54-inch Plush Multilevel Climbing Tower",
+        "price": 49.99
+      },
+      {
+        "sku": "FUR-TRE-010",
+        "brand": "New Cat Condos",
+        "name": "Solid Wood 4-Tier Cat Dynamic Tree",
+        "price": 139.99
+      },
+      {
+        "sku": "FUR-TRE-011",
+        "brand": "Trixie",
+        "name": "Baza Cozy Floor-to-Ceiling Tension Tree",
+        "price": 55.0
+      },
+      {
+        "sku": "FUR-TRE-012",
+        "brand": "Prevue Pet",
+        "name": "Flower Power Decorative Activity Tower",
+        "price": 68.99
+      },
+      {
+        "sku": "FUR-TRE-013",
+        "brand": "PetPals",
+        "name": "Hand-Woven Paper Rope Perch Tower",
+        "price": 89.99
+      },
+      {
+        "sku": "FUR-TRE-014",
+        "brand": "Catry",
+        "name": "Bed-Cradle Complex Activity Center Tree",
+        "price": 62.0
+      },
+      {
+        "sku": "FUR-TRE-015",
+        "brand": "Hey-Brother",
+        "name": "Extra Large Luxury Multi-Condo Tower",
+        "price": 99.99
+      }
+]

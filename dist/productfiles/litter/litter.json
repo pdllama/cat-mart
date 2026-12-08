@@ -1,0 +1,140 @@
+[
+    {
+        "sku": "LIT-LIT-001",
+        "brand": "Dr. Elsey's",
+        "name": "Ultra Clumping Clay Unscented Litter",
+        "litterType": "clay",
+        "features": ["clumping"],
+        "price": 19.99,
+        "mass": 9070
+      },
+      {
+        "sku": "LIT-LIT-002",
+        "brand": "The World's Best",
+        "name": "Multiple Cat Unscented Corn Litter",
+        "litterType": "corn",
+        "features": [],
+        "price": 29.5,
+        "mass": 6800
+      },
+      {
+        "sku": "LIT-LIT-003",
+        "brand": "Fresh Step",
+        "name": "Odor Shield Scented Clay Clumping Litter",
+        "litterType": "clay",
+        "features": ["scented", "clumping"],
+        "price": 16.49,
+        "mass": 6350
+      },
+      {
+        "sku": "LIT-LIT-004",
+        "brand": "PrettyLitter",
+        "name": "Health Indicator Silica Crystal Litter",
+        "litterType": "crystal",
+        "features": [],
+        "price": 24.0,
+        "mass": 2720
+      },
+      {
+        "sku": "LIT-LIT-005",
+        "brand": "Yesterday's News",
+        "name": "Unscented Non-Clumping Paper Pellets",
+        "litterType": "wood",
+        "features": [],
+        "price": 32.99,
+        "mass": 13600
+      },
+      {
+        "sku": "LIT-LIT-006",
+        "brand": "Arm & Hammer",
+        "name": "Clump & Seal Slide Multi-Cat Litter",
+        "litterType": "clay",
+        "features": ["clumping"],
+        "price": 22.99,
+        "mass": 9100
+      },
+      {
+        "sku": "LIT-LIT-007",
+        "brand": "Purina Tidy Cats",
+        "name": "Free & Clean Unscented Lightweight Clay",
+        "litterType": "clay",
+        "features": [],
+        "price": 15.99,
+        "mass": 3850
+      },
+      {
+        "sku": "LIT-LIT-008",
+        "brand": "Ökocat",
+        "name": "Natural Crushed Wood Clumping Litter",
+        "litterType": "wood",
+        "features": ["clumping"],
+        "price": 18.49,
+        "mass": 5980
+      },
+      {
+        "sku": "LIT-LIT-009",
+        "brand": "Sustainably Yours",
+        "name": "Natural Multi-Cat Corn & Cassava Litter",
+        "litterType": "corn",
+        "features": [],
+        "price": 23.99,
+        "mass": 5900
+      },
+      {
+        "sku": "LIT-LIT-010",
+        "brand": "Feline Pine",
+        "name": "Original Non-Clumping Pine Pellet Litter",
+        "litterType": "wood",
+        "features": [],
+        "price": 11.29,
+        "mass": 9070
+      },
+      {
+        "sku": "LIT-LIT-011",
+        "brand": "Boxiecat",
+        "name": "Premium Hard Clumping Unscented Clay",
+        "litterType": "clay",
+        "features": ["clumping"],
+        "price": 21.99,
+        "mass": 7250
+      },
+      {
+        "sku": "LIT-LIT-012",
+        "brand": "Catit",
+        "name": "Go Natural Pea Husk Clumping Litter",
+        "litterType": "wood",
+        "features": ["clumping"],
+        "price": 25.99,
+        "mass": 5600
+      },
+      {
+        "sku": "LIT-LIT-013",
+        "brand": "Scoop Away",
+        "name": "Complete Performance Scented Litter",
+        "litterType": "clay",
+        "features": ["scented"],
+        "price": 14.49,
+        "mass": 6350
+      },
+      {
+        "sku": "LIT-LIT-014",
+        "brand": "Next Gen",
+        "name": "Green Tea All-Natural Wood Litter",
+        "litterType": "wood",
+        "features": [],
+        "price": 17.99,
+        "mass": 2720
+      },
+      {
+        "sku": "LIT-LIT-015",
+        "brand": "Pioneer Pet",
+        "name": "SmartCat All-Natural Clumping Grass Litter",
+        "litterType": "grass",
+        "features": ["clumping"],
+        "price": 26.99,
+        "mass": 4530,
+        "onsale": true,
+        "off": 20,
+        "newprice": 21.49
+      }
+]

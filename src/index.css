@@ -3,13 +3,29 @@
   --secondary: #6E655C;
   --tertiary: #B87748;
 
+  /* soft tints derived from the brand palette */
+  --primary-soft: color-mix(in srgb, var(--primary) 18%, white);
+  --tertiary-dark: color-mix(in srgb, var(--tertiary) 85%, black);
+  --border: color-mix(in srgb, var(--secondary) 18%, white);
+
   --main-font: "Krub", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
   font-family: var(--main-font);
+  color: #2b2622;
+  background: #fff;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+input[type="checkbox"] {
+  accent-color: var(--tertiary);
+  width: 16px;
+  height: 16px;
+}

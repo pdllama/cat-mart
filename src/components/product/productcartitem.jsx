@@ -1,10 +1,13 @@
 import { useEffect, useState, useTransition } from "react"
-import { LinearProgress, Button, CircularProgress, Modal, Backdrop, Snackbar } from "@mui/material"
+import { LinearProgress, Modal, Snackbar } from "@mui/material"
 import AddIcon from '@mui/icons-material/Add';
 import RemoveIcon from '@mui/icons-material/Remove';
-import { get_product_json, get_product_image_link } from "../../app/utils"
-import { qtyLimit } from "../../app/config"
+import DeleteOutlineIcon from '@mui/icons-material/DeleteOutlineOutlined';
 import ClearIcon from '@mui/icons-material/Clear';
+import { get_product_json, get_product_image_link } from "../../app/utils"
+import { qtyLimit, cartCookieOptions } from "../../app/config"
+import { formatSize } from "./productcard";
+import { Link } from "react-router";
 
 export default function ProductCartItem({sku, qty, cookies, setCookie, removeCookie}) {
 
@@ -15,80 +18,89 @@ export default function ProductCartItem({sku, qty, cookies, setCookie, removeCoo
     const [noti, setNoti] = useState(false);
 
     useEffect(() => {
-        get_product_json(sku).then(p => {setProduct(p); setPendingProduct(false)});
-    }, [])
-
-    useEffect(() => {
         setPendingProduct(true);
         get_product_json(sku).then(p => {setProduct(p); setPendingProduct(false)});
     }, [sku])
 
+    const unitPrice = product ? (product.onsale ? product.newprice : product.price) : 0
+    const size = product && formatSize(product)
+
     return (
-        <div className={`w-full h-fit xs:h-[150px] p-3 rounded-md shadow-md flex flex-col xs:flex-row items-center overflow-hidden gap-2 ${pendingProduct ? "justify-center" : ""}`}>
+        <div className={`w-full py-5 flex gap-4 ${pendingProduct ? "items-center justify-center min-h-[128px]" : ""}`}>
             {pendingProduct ?
-                <LinearProgress sx={{width: "100%", borderRadius: "8px", backgroundColor: "var(--primary)"}}/> :
+                <LinearProgress sx={{width: "100%", borderRadius: "8px", backgroundColor: "var(--primary)", '& .MuiLinearProgress-bar': {backgroundColor: "var(--tertiary)"}}}/> :
                 <>
-                <img src={get_product_image_link(product.sku)} className={`max-w-[150px]`}/>
-                <div className="flex flex-col w-full gap-1">
-                    <p className="text-tertiary text-sm font-medium">{product.brand}</p>
-                    <p className="text-md font-bold">
-                        {product.name}
-                        {product.mass ? ` ${product.mass > 1000 ? `${product.mass/1000}kg` : `${product.mass}g`}` : 
-                        product.volume ? ` ${ product.volume > 1 ? `${product.volume}L` : `${product.volume*1000}mL`}` : ""}
-                    </p>
-                    <p className="text-black text-xl font-bold">
-                        {product.onsale ? <span className="text-lg text-secondary line-through mr-1">${product.price}</span> : <></>}
-                        ${product.onsale ? product.newprice : product.price}ea
-                    </p>
-                </div>
-                <div className="flex flex-col gap-3">
-                    <p className="text-tertiary text-3xl font-bold">${product.onsale ? (product.newprice*qty).toFixed(2) : (product.price*qty).toFixed(2)}</p>
-                    <div className="flex justify-center items-center h-fit gap-1 min-h-[28px] relative">
-                        <Button 
-                            disabled={cartQtyTransition}
-                            sx={{"&.MuiButtonBase-root": {backgroundColor: "var(--primary)", borderRadius: "50%", padding: "0.25rem", minWidth: 0, width: "1.5rem", height: "1.5rem", opacity: cartQtyTransition? 0.2 : qty === 1 ? 0.5 : 1, pointerEvents: qty === 1 ? "none" : "auto"}}}
-                            onClick={(e) => {
-                                if (qty === 1) {
-                                    if (cookies.cart.length === 1) {
-                                        removeCookie("cart")
-                                    }
-                                } else {
-                                    setCookie(
-                                        "cart", 
-                                        cookies.cart.map(i => {
-                                            if (i.sku === product.sku) {i.qty--}
-                                            return i
-                                        })
-                                        , 
-                                        {path: "/", maxAge: 7*24*60*60*1000}
-                                    )
-                                }
-                            }}
-                        >
-                            <RemoveIcon sx={{width: "1rem", color: "var(--secondary)"}}/>
-                        </Button>
-                        <p className="text-xl font-medium text-secondary" style={{opacity: cartQtyTransition? 0.2 : 1}}>{qty}</p>
-                        <Button 
-                            disabled={qty === qtyLimit || cartQtyTransition}
-                            sx={{"&.MuiButtonBase-root": {backgroundColor: "var(--primary)", borderRadius: "50%", padding: "0.25rem", minWidth: 0, width: "1.5rem", height: "1.5rem", visibility: qty === qtyLimit ? 'hidden' : "visible", opacity: cartQtyTransition? 0.2 : 1}}}
-                            onClick={(e) => {
-                                setCookie(
-                                    "cart", 
-                                    cookies.cart.map(i => {
-                                        if (i.sku === product.sku) {i.qty++}
-                                        return i
-                                    })
-                                    , 
-                                    {path: "/", maxAge: 7*24*60*60*1000}
-                                )
-                            }}
-                        >
-                            {(qty != qtyLimit) && <AddIcon sx={{width: "1rem", color: "var(--secondary)"}}/>}
-                        </Button>
-                        {cartQtyTransition && <div className="size-full absolute top-0 flex justify-center items-center"><LinearProgress sx={{backgroundColor: "var(--secondary)", height: '4px', width: "100%"}}/> </div>}
+                <Link to={`/product/${product.sku}`} className="shrink-0 size-24 sm:size-28 rounded-xl border border-soft bg-white flex items-center justify-center overflow-hidden">
+                    <img src={get_product_image_link(product.sku)} alt={product.name} className="size-full object-contain p-2"/>
+                </Link>
+                <div className="flex flex-1 min-w-0 flex-col sm:flex-row gap-3 sm:gap-6">
+                    <div className="flex flex-col flex-1 min-w-0 gap-0.5">
+                        <p className="text-tertiary text-xs font-bold uppercase tracking-wider">{product.brand}</p>
+                        <Link to={`/product/${product.sku}`} className="font-semibold leading-snug hover:text-[var(--tertiary)] hover:underline underline-offset-2">{product.name}</Link>
+                        {size && <p className="text-xs text-secondary">{size}</p>}
+                        <p className="text-sm mt-1">
+                            {product.onsale && <span className="text-secondary line-through mr-1.5">${product.price}</span>}
+                            <span className={product.onsale ? "text-tertiary font-semibold" : ""}>${unitPrice}</span>
+                            <span className="text-secondary"> each</span>
+                        </p>
                     </div>
-                    <div className="flex justify-center">
-                        <button className="cursor-pointer underline text-blue-600" onClick={() => setConfirmOpen(true)}><p>Remove</p></button>
+                    <div className="flex sm:flex-col items-center sm:items-end justify-between gap-3">
+                        <p className="text-xl font-bold order-2 sm:order-1">${(unitPrice*qty).toFixed(2)}</p>
+                        <div className="flex items-center gap-3 order-1 sm:order-2">
+                            <div className="relative flex items-center h-10 rounded-full border-[1.5px] border-soft px-1" style={{opacity: cartQtyTransition ? 0.5 : 1}}>
+                                <button
+                                    className="size-8 rounded-full flex items-center justify-center hover:bg-primary-soft cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed"
+                                    aria-label="Decrease quantity"
+                                    disabled={cartQtyTransition || qty === 1}
+                                    onClick={() => {
+                                        if (qty === 1) {
+                                            if (cookies.cart.length === 1) {
+                                                removeCookie("cart")
+                                            }
+                                        } else {
+                                            setCookie(
+                                                "cart",
+                                                cookies.cart.map(i => {
+                                                    if (i.sku === product.sku) {i.qty--}
+                                                    return i
+                                                })
+                                                ,
+                                                cartCookieOptions
+                                            )
+                                        }
+                                    }}
+                                >
+                                    <RemoveIcon sx={{fontSize: 18, color: "var(--secondary)"}}/>
+                                </button>
+                                <span className="w-8 text-center font-semibold">{qty}</span>
+                                <button
+                                    className="size-8 rounded-full flex items-center justify-center hover:bg-primary-soft cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed"
+                                    aria-label="Increase quantity"
+                                    disabled={qty === qtyLimit || cartQtyTransition}
+                                    onClick={() => {
+                                        setCookie(
+                                            "cart",
+                                            cookies.cart.map(i => {
+                                                if (i.sku === product.sku) {i.qty++}
+                                                return i
+                                            })
+                                            ,
+                                            cartCookieOptions
+                                        )
+                                    }}
+                                >
+                                    <AddIcon sx={{fontSize: 18, color: "var(--secondary)"}}/>
+                                </button>
+                                {cartQtyTransition && <div className="absolute inset-x-3 bottom-0"><LinearProgress sx={{backgroundColor: "var(--secondary)", height: '3px'}}/></div>}
+                            </div>
+                            <button
+                                className="size-10 rounded-full flex items-center justify-center text-secondary hover:bg-red-50 hover:text-red-700 cursor-pointer"
+                                aria-label="Remove item"
+                                onClick={() => setConfirmOpen(true)}
+                            >
+                                <DeleteOutlineIcon fontSize="small"/>
+                            </button>
+                        </div>
                     </div>
                 </div>
                 </>
@@ -96,45 +108,42 @@ export default function ProductCartItem({sku, qty, cookies, setCookie, removeCoo
             <Modal
                 open={confirmOpen}
                 onClose={() => setConfirmOpen(false)}
-                
             >
-                <div className="w-screen h-screen flex justify-center items-center" onClick={() => setConfirmOpen(false)}>
-                    <div className="w-[70%] max-w-[300px] h-fit flex flex-col p-2 rounded-sm bg-primary relative gap-15" onClick={(e) => e.stopPropagation()}>
-                        <Button className="w-fit" sx={{"&.MuiButtonBase-root": {position: "absolute", top: "0px", right: "0px", paddingX: "4px"}}} onClick={() => setConfirmOpen(false)}>
-                            <ClearIcon/>
-                        </Button>
-                        <div className="mt-8 px-5"><p className="text-xl text-center font-medium">Are you sure you want to remove this product from your shopping cart?</p></div>
-                        <div className="flex flex-col gap-2 size-full">
-                        <Button 
-                            variant="text" 
-                            sx={{'&.MuiButtonBase-root': {fontSize: "16px", backgroundColor: "var(--tertiary)", fontFamily: "var(--main-font)", color: "black"}}}
-                            onClick={() => {
-                                setCookie(
-                                    "cart", 
-                                    cookies.cart.filter(i => {
-                                        return i.sku !== product.sku
-                                    })
-                                    , 
-                                    {path: "/", maxAge: 7*24*60*60*1000}
-                                )
-                                setConfirmOpen(false)
-                                setNoti(true)
-                            }}
-                        >
-                            Yes
-                        </Button>
-                        <Button 
-                            variant="text" 
-                            sx={{'&.MuiButtonBase-root': {fontSize: "16px", border: "1px solid var(--secondary)", fontFamily: "var(--main-font)", color: "var(--secondary)"}}}
-                            onClick={() => {setConfirmOpen(false)}}
-                        >
-                            No
-                        </Button>
+                <div className="w-screen h-screen flex justify-center items-center p-4" onClick={() => setConfirmOpen(false)}>
+                    <div className="w-full max-w-[380px] flex flex-col gap-5 p-6 rounded-2xl bg-white shadow-2xl relative" onClick={(e) => e.stopPropagation()}>
+                        <button className="absolute top-3 right-3 size-9 rounded-full flex items-center justify-center hover:bg-black/5 cursor-pointer" aria-label="Close" onClick={() => setConfirmOpen(false)}>
+                            <ClearIcon fontSize="small"/>
+                        </button>
+                        <div className="pr-6">
+                            <p className="text-xl font-bold">Remove item?</p>
+                            <p className="text-secondary mt-1 text-sm">Are you sure you want to remove this product from your shopping cart?</p>
+                        </div>
+                        <div className="flex gap-2">
+                            <button className="btn btn-outline flex-1" onClick={() => setConfirmOpen(false)}>
+                                Cancel
+                            </button>
+                            <button
+                                className="btn btn-primary flex-1"
+                                onClick={() => {
+                                    setCookie(
+                                        "cart",
+                                        cookies.cart.filter(i => {
+                                            return i.sku !== product.sku
+                                        })
+                                        ,
+                                        cartCookieOptions
+                                    )
+                                    setConfirmOpen(false)
+                                    setNoti(true)
+                                }}
+                            >
+                                Remove
+                            </button>
                         </div>
                     </div>
                 </div>
             </Modal>
-            <Snackbar 
+            <Snackbar
                 open={noti}
                 autoHideDuration={3000}
                 onClose={() => setNoti(false)}

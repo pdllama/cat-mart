@@ -1,12 +1,10 @@
-import { Button, LinearProgress } from "@mui/material"
-import { useCookies } from "react-cookie"
-import ProductCartItem from "../components/product/productcartitem";
 import CartMain from "./cart/main";
 import { Outlet, useLocation } from "react-router";
 import CartShipping from "./cart/shipping";
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState } from "react";
 import CartPayment from "./cart/payment";
 import CartSuccess from "./cart/success";
+import CheckIcon from '@mui/icons-material/Check';
 
 const progmap = {
     "/cart": 0,
@@ -15,9 +13,38 @@ const progmap = {
     "/cart/success": 100
 }
 
+const steps = [
+    { label: "Cart", prog: 0 },
+    { label: "Shipping", prog: 33 },
+    { label: "Payment", prog: 66 },
+    { label: "Done", prog: 100 },
+]
+
+function CheckoutSteps({ prog }) {
+    return (
+        <ol className="w-full max-w-[640px] flex items-start">
+            {steps.map((step, i) => {
+                const done = prog > step.prog
+                const current = prog === step.prog
+                return (
+                    <li key={step.label} className="flex-1 flex flex-col items-center relative">
+                        {i !== 0 &&
+                            <span className={`absolute top-4 right-1/2 w-full h-[3px] -z-0 transition-colors ${prog >= step.prog ? "bg-tertiary" : "bg-primary-soft"}`}/>
+                        }
+                        <span className={`relative z-10 size-8 rounded-full flex items-center justify-center text-sm font-bold transition-colors
+                            ${done ? "bg-tertiary text-white" : current ? "bg-tertiary text-white ring-4 ring-[var(--primary)]" : "bg-white border-2 border-[var(--primary)] text-secondary"}`}>
+                            {done ? <CheckIcon sx={{ fontSize: 18 }}/> : i + 1}
+                        </span>
+                        <span className={`mt-2 text-xs sm:text-sm ${current ? "font-bold text-tertiary" : "text-secondary"}`}>{step.label}</span>
+                    </li>
+                )
+            })}
+        </ol>
+    )
+}
+
 function Cart({}) {
 
-    
     const [prog, setProg] = useState(0)
     const location = useLocation();
     const [formData, setFormData] = useState({
@@ -35,37 +62,20 @@ function Cart({}) {
     }
 
     useEffect(() => {
-        setProg(progmap[location.pathname])
+        setProg(progmap[location.pathname.replace(/\/$/, "")] ?? 0)
     }, [location.pathname])
 
 
     return (
-        <div className="w-full flex flex-col items-center p-5">
-            <div className="w-full max-w-[1000px] h-full flex flex-col gap-2 items-center relative">
-                <div className="relative w-[90%]">
-                    <LinearProgress variant="determinate" value={prog} sx={{width: "100%", borderRadius: "8px", backgroundColor: "var(--primary)", '& .MuiLinearProgress-bar': {backgroundColor: "var(--tertiary)"}}}/>
-                    <div className="absolute w-full flex gap-2 top-0 text-nowrap">
-                        <div className="absolute top-[-9.5px] left-[-12.5px] flex flex-col items-center">
-                            <div className=" size-[25px] rounded-[50%] bg-tertiary"/>
-                            <div className="w-[25px] flex justify-center"><p className="text-xs text-center">1. Fill Cart</p></div>
-                        </div>
-                        <div className="absolute top-[-9.5px] flex flex-col items-center" style={{left: "calc(33% - 12.5px)"}}>
-                            <div className={`size-[25px] rounded-[50%] ${prog >= 33 ? "bg-tertiary" : "bg-primary"} transition-[background-color]`}/>
-                            <div className="w-[25px] flex justify-center"><p className="text-xs text-center">2. Shipping Info</p></div>
-                        </div>
-                        <div className="absolute top-[-9.5px] flex flex-col items-center"  style={{left: "calc(66% - 12.5px)"}}>
-                            <div className={`size-[25px] rounded-[50%] ${prog >= 66 ? "bg-tertiary" : "bg-primary"} transition-[background-color]`}/>
-                            <div className="w-[25px] flex justify-center"><p className="text-xs text-center">3. Payment Info</p></div>
-                        </div>
-                        <div className="absolute top-[-9.5px] flex flex-col items-center" style={{left: "calc(100% - 12.5px)"}}>
-                            <div className={`size-[25px] rounded-[50%] ${prog === 100 ? "bg-tertiary" : "bg-primary"}  transition-[background-color]`}/>
-                            <div className="w-[25px] flex justify-center"><p className="text-xs text-center">4. Success</p></div>
-                        </div> 
-                    </div>
+        <div className="w-full flex flex-col items-center">
+            <div className="w-full border-b border-soft bg-primary-soft">
+                <div className="page-container py-6 flex justify-center">
+                    <CheckoutSteps prog={prog}/>
                 </div>
+            </div>
+            <div className="page-container max-w-[1180px] flex flex-col gap-2 pt-8">
                 <Outlet context={{changeShippingData, changePaymentData, shipping: formData.shipping, payment: formData.payment, orderProcessed, setOrderProcessed, orderEdited, setOrderEdited}}/>
             </div>
-
         </div>
     )
 }

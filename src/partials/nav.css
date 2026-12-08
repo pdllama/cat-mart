@@ -1,11 +1,22 @@
 .nav-outer {
     width: 100%;
-    height: 70px;
 }
 
-
-.collapsible-button {
-    @media (min-width: 769px) {
-        display: none;
-    }
+.nav-dropdown {
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 150ms, transform 150ms, visibility 150ms;
+}
+.nav-category:hover .nav-dropdown,
+.nav-category:focus-within .nav-dropdown {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+}
+/* after a link is clicked, fade the dropdown out even though the mouse is still over it */
+.nav-category.nav-dismissed .nav-dropdown {
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(6px);
 }

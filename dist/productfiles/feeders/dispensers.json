@@ -1,0 +1,117 @@
+[
+    {
+        "sku": "FED-DIS-001",
+        "brand": "WOPET",
+        "name": "Automatic Wi-Fi Enabled Smart Feeder",
+        "features": ["wi-fi Enabled"],
+        "price": 79.99,
+        "volume": 4.0
+      },
+      {
+        "sku": "FED-DIS-002",
+        "brand": "PetSafe",
+        "name": "Healthy Pet Simply Feed Automatic Feeder",
+        "features": ["automatic"],
+        "price": 99.99,
+        "volume": 5.6
+      },
+      {
+        "sku": "FED-DIS-003",
+        "brand": "Sure Petcare",
+        "name": "SureFeed Microchip Pet Feeder",
+        "features": ["automatic"],
+        "price": 179.99
+      },
+      {
+        "sku": "FED-DIS-004",
+        "brand": "Cat Mate",
+        "name": "C500 5-Meal Automatic Feeder with Ice Packs",
+        "features": ["automatic"],
+        "price": 49.95
+      },
+      {
+        "sku": "FED-DIS-005",
+        "brand": "PetKit",
+        "name": "Fresh Element Solo Auto Feeder",
+        "features": ["wi-fi Enabled", "automatic"],
+        "price": 69.99,
+        "volume": 3.0
+      },
+      {
+        "sku": "FED-DIS-006",
+        "brand": "Amazon Basics",
+        "name": "Gravity Pet Food Dispenser",
+        "features": [],
+        "price": 16.49,
+        "mass": 2700
+      },
+      {
+        "sku": "FED-DIS-007",
+        "brand": "West Paw",
+        "name": "Toppl Treat Dispensing Puzzle Toy",
+        "features": ["puzzle/Toy"],
+        "price": 19.95
+      },
+      {
+        "sku": "FED-DIS-008",
+        "brand": "KONG",
+        "name": "Cat Wobbler Food Dispenser",
+        "features": ["puzzle/Toy"],
+        "price": 15.99
+      },
+      {
+        "sku": "FED-DIS-009",
+        "brand": "Trixie",
+        "name": "Activity Strategy Game 5-in-1 Fun Board",
+        "features": ["puzzle/Toy"],
+        "price": 29.99,
+        "onsale": true,
+        "off": 25,
+        "newprice": 22.49
+      },
+      {
+        "sku": "FED-DIS-010",
+        "brand": "Doc & Phoebe's",
+        "name": "Indoor Hunting Cat Feeder Kit",
+        "features": ["puzzle/Toy"],
+        "price": 19.99
+      },
+      {
+        "sku": "FED-DIS-011",
+        "brand": "Arf Pets",
+        "name": "Automatic Pet Feeder with Voice Recorder",
+        "features": ["automatic"],
+        "price": 64.99,
+        "volume": 4.0
+      },
+      {
+        "sku": "FED-DIS-012",
+        "brand": "HoneyGuaridan",
+        "name": "Automatic Double Cat Feeder Splitter",
+        "features": ["automatic"],
+        "price": 75.99,
+        "volume": 5.0
+      },
+      {
+        "sku": "FED-DIS-013",
+        "brand": "Litter-Robot",
+        "name": "Feeder-Robot WiFi Enabled Dispenser",
+        "features": ["wi-fi Enabled"],
+        "price": 249.0
+      },
+      {
+        "sku": "FED-DIS-014",
+        "brand": "Bergan",
+        "name": "Petite Gourmet Gravity Feeder",
+        "features": [],
+        "price": 13.99,
+        "mass": 680
+      },
+      {
+        "sku": "FED-DIS-015",
+        "brand": "Aisitin",
+        "name": "Timed 6-Meal Tray Automatic Feeder",
+        "features": ["automatic"],
+        "price": 32.99
+      }
+]

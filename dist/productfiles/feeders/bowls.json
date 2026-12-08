@@ -1,0 +1,95 @@
+[
+    {
+        "sku": "FED-BOW-001",
+        "brand": "Dr. Catsby",
+        "name": "Whisker Relief Orthopedic Bowl",
+        "price": 19.99
+      },
+      {
+        "sku": "FED-BOW-002",
+        "brand": "Necoichi",
+        "name": "Raised Ceramic Cat Food Bowl",
+        "price": 16.99
+      },
+      {
+        "sku": "FED-BOW-003",
+        "brand": "Catit",
+        "name": "Senses 2.0 Digger Slow Feeder",
+        "price": 14.99
+      },
+      {
+        "sku": "FED-BOW-004",
+        "brand": "Loving Pets",
+        "name": "Bella Bowl Stainless Steel",
+        "price": 6.49,
+        "onsale": true,
+        "off": 40,
+        "newprice": 3.89
+      },
+      {
+        "sku": "FED-BOW-005",
+        "brand": "Y YHY",
+        "name": "Elevated Tilted Cat Bowl",
+        "price": 15.99
+      },
+      {
+        "sku": "FED-BOW-006",
+        "brand": "Van Ness",
+        "name": "Ecofriendly Bamboo Cat Dish",
+        "price": 3.99
+      },
+      {
+        "sku": "FED-BOW-007",
+        "brand": "Felliip",
+        "name": "Kaleido Shallow Acrylic Bowl",
+        "price": 11.5
+      },
+      {
+        "sku": "FED-BOW-008",
+        "brand": "OurPets",
+        "name": "Durapet Premium Rubber-Ring Bowl",
+        "price": 7.99
+      },
+      {
+        "sku": "FED-BOW-009",
+        "brand": "Pidan",
+        "name": "Dual Elevated Stand and Bowl Set",
+        "price": 22.0
+      },
+      {
+        "sku": "FED-BOW-010",
+        "brand": "Binkies",
+        "name": "Ceramic Whisker-Friendly Saucer",
+        "price": 9.99
+      },
+      {
+        "sku": "FED-BOW-011",
+        "brand": "Signature Housewares",
+        "name": "Fish Bone Ceramic Pet Bowl",
+        "price": 5.99
+      },
+      {
+        "sku": "FED-BOW-012",
+        "brand": "JW Pet",
+        "name": "Grip-Tight No-Skid Stainless Steel Bowl",
+        "price": 8.49
+      },
+      {
+        "sku": "FED-BOW-013",
+        "brand": "Mesasa",
+        "name": "Bamboo Elevated Double Bowl Diner",
+        "price": 24.99
+      },
+      {
+        "sku": "FED-BOW-014",
+        "brand": "Vivipet",
+        "name": "Ceramic Q-Bowl Elevated",
+        "price": 18.0
+      },
+      {
+        "sku": "FED-BOW-015",
+        "brand": "Park Life Designs",
+        "name": "Chariot Heavyweight Ceramic Bowl",
+        "price": 12.99
+      }
+]

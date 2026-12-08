@@ -39,6 +39,10 @@
   background-color: var(--primary);
 }
 
+.bg-primary-soft {
+  background-color: var(--primary-soft);
+}
+
 .bg-secondary {
   background-color: var(--secondary);
 }
@@ -51,3 +55,116 @@
   background-color: var(--secondary);
 }
 
+.border-soft {
+  border-color: var(--border);
+}
+
+/* ---------- layout ---------- */
+.page-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+@media (min-width: 768px) {
+  .page-container {
+    padding-inline: 1.5rem;
+  }
+}
+
+.section-title {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  color: var(--secondary);
+}
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+}
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.625rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.25rem;
+  cursor: pointer;
+  transition: background-color 150ms, color 150ms, border-color 150ms, box-shadow 150ms;
+  white-space: nowrap;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background-color: var(--tertiary);
+  color: #fff;
+}
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--tertiary-dark);
+}
+.btn-soft {
+  background-color: var(--primary);
+  color: #2b2622;
+}
+.btn-soft:hover:not(:disabled) {
+  background-color: var(--tertiary);
+  color: #fff;
+}
+.btn-outline {
+  border: 1.5px solid var(--secondary);
+  color: var(--secondary);
+  background: #fff;
+}
+.btn-outline:hover:not(:disabled) {
+  background-color: var(--secondary);
+  color: #fff;
+}
+.btn-lg {
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+}
+
+/* ---------- surfaces ---------- */
+.card-surface {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+
+.link-underline {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.filter-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

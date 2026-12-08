@@ -1,53 +1,68 @@
-import { useState, useRef, useEffect, Children } from "react"
+import { useState, useRef, useEffect, useCallback, Children } from "react"
 import ArrowForwardIosIcon from '@mui/icons-material/ArrowForwardIos';
 import ArrowBackIosNewIcon from '@mui/icons-material/ArrowBackIosNew';
 
-export default function ProductCarousel({children, cardWidth=200, gap=2, maxViewportWidth=1000}) {
+export default function ProductCarousel({children, cardWidth=230, gap=16}) {
 
-    const numItems = Children.count(children)
-    const breakpoints = Array(numItems).fill().map((p, i) => i*cardWidth + i*(gap*16))
-    const [position, setPosition] = useState(0)
-    const viewportRef = useRef(null)
-    const innerRef = useRef(null)
+    const trackRef = useRef(null)
+    const [canPrev, setCanPrev] = useState(false)
+    const [canNext, setCanNext] = useState(true)
 
-    const currLeft = breakpoints[position]*-1
-    
+    const updateArrows = useCallback(() => {
+        const el = trackRef.current
+        if (!el) return
+        setCanPrev(el.scrollLeft > 4)
+        setCanNext(el.scrollLeft + el.clientWidth < el.scrollWidth - 4)
+    }, [])
+
+    useEffect(() => {
+        updateArrows()
+        window.addEventListener("resize", updateArrows)
+        return () => window.removeEventListener("resize", updateArrows)
+    }, [updateArrows])
+
+    const scrollByCards = (dir) => {
+        const el = trackRef.current
+        if (!el) return
+        const step = cardWidth + gap
+        const visible = Math.max(1, Math.floor(el.clientWidth / step))
+        el.scrollBy({ left: dir * visible * step, behavior: "smooth" })
+    }
+
+    const arrowClass = "hidden sm:flex absolute top-[38%] -translate-y-1/2 z-10 size-11 rounded-full bg-white text-secondary shadow-lg border border-soft items-center justify-center cursor-pointer hover:bg-secondary hover:text-white transition-colors"
 
     return (
-        <>
-        <style>
-            {`
-                .smooth-transition {
-                    transition: left 0.5s, right 0.5s;
-                    @media (max-width: 475px) {
-                        padding-left: 25%;
-                    }
-                }
-            `}
-        </style>
-        <div style={{maxWidth: `${maxViewportWidth}px`}} className="overflow-hidden h-[355px] w-[100%] p-2 flex relative" ref={viewportRef}>
-            <div className="absolute flex justify-start h-fit top-1 smooth-transition" style={{gap: `${gap}rem`, left: currLeft}} ref={innerRef}>
-                {children}
-            </div>
-            {(position === 0 || (viewportRef.current && innerRef.current.offsetWidth+currLeft > viewportRef.current.offsetWidth)) &&
-            <button 
-                className="absolute right-2 bg-secondary text-white p-2 cursor-pointer rounded-sm hover:!bg-gray-700" 
-                style={{top: "calc(50% - 20px)"}}
-                onClick={() => setPosition(position+1)}
+        <div className="relative w-full">
+            <div
+                ref={trackRef}
+                onScroll={updateArrows}
+                className="flex overflow-x-auto snap-x snap-mandatory no-scrollbar pb-4 pt-1 px-1"
+                style={{gap: `${gap}px`, scrollPaddingInline: "4px"}}
             >
-                <ArrowForwardIosIcon/>
+                {Children.map(children, (child) => (
+                    <div className="snap-start shrink-0" style={{width: `${cardWidth}px`}}>
+                        {child}
+                    </div>
+                ))}
+            </div>
+            {canPrev &&
+            <button
+                className={`${arrowClass} -left-3 md:-left-5`}
+                aria-label="Previous products"
+                onClick={() => scrollByCards(-1)}
+            >
+                <ArrowBackIosNewIcon fontSize="small"/>
             </button>
             }
-            {position !== 0 &&
-            <button 
-                className="absolute left-2 bg-secondary text-white p-2 cursor-pointer rounded-sm hover:!bg-gray-700" 
-                style={{top: "calc(50% - 20px)"}}
-                onClick={() => setPosition(position-1)}
+            {canNext &&
+            <button
+                className={`${arrowClass} -right-3 md:-right-5`}
+                aria-label="Next products"
+                onClick={() => scrollByCards(1)}
             >
-                <ArrowBackIosNewIcon/>
+                <ArrowForwardIosIcon fontSize="small"/>
             </button>
             }
         </div>
-        </>
     )
 }

@@ -58,7 +58,7 @@ export const filterList = (totalList, activeFilters) => {
 }
 
 export const initBrandFilters = (totalList) => {
-    return totalList.map(item => item.brand);
+    return [...new Set(totalList.map(item => item.brand))].sort((a, b) => a.localeCompare(b));
 }
 
 export const initPriceRangeFilters = (totalList) => {

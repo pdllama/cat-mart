@@ -1,0 +1,122 @@
+[
+    {
+        "sku": "FOO-DRY-001",
+        "brand": "Orijen",
+        "name": "Cat & Kitten Grain-Free High-Protein Dry Food",
+        "foodType": "chicken",
+        "price": 31.99,
+        "mass": 1800
+      },
+      {
+        "sku": "FOO-DRY-002",
+        "brand": "Acana",
+        "name": "Wild Prairie Regionals Dry Cat Food",
+        "foodType": "chicken",
+        "price": 26.5,
+        "mass": 1800
+      },
+      {
+        "sku": "FOO-DRY-003",
+        "brand": "Royal Canin",
+        "name": "Feline Health Nutrition Indoor 27",
+        "foodType": "chicken",
+        "price": 45.99,
+        "mass": 3170
+      },
+      {
+        "sku": "FOO-DRY-004",
+        "brand": "Hill's Science Diet",
+        "name": "Adult Urinary Hairball Control Dry Food",
+        "foodType": "chicken",
+        "price": 38.99,
+        "mass": 3170
+      },
+      {
+        "sku": "FOO-DRY-005",
+        "brand": "Blue Buffalo",
+        "name": "Wilderness Chicken Recipe Grain-Free",
+        "foodType": "chicken",
+        "price": 22.99,
+        "mass": 2260
+      },
+      {
+        "sku": "FOO-DRY-006",
+        "brand": "Purina Pro Plan",
+        "name": "LiveClear Allergen Reducing Adult Dry Food",
+        "foodType": "chicken",
+        "price": 41.98,
+        "mass": 2490
+      },
+      {
+        "sku": "FOO-DRY-007",
+        "brand": "Wellness",
+        "name": "CORE Grain-Free Turkey & Duck Dry Food",
+        "foodType": "turkey",
+        "price": 25.99,
+        "mass": 2260
+      },
+      {
+        "sku": "FOO-DRY-008",
+        "brand": "Taste of the Wild",
+        "name": "Rocky Mountain Grain-Free Venison & Salmon",
+        "foodType": "salmon",
+        "price": 19.99,
+        "mass": 2260
+      },
+      {
+        "sku": "FOO-DRY-009",
+        "brand": "Merrick",
+        "name": "Purrfect Bistro Grain-Free Real Salmon Dry",
+        "foodType": "salmon",
+        "price": 21.49,
+        "mass": 1800
+      },
+      {
+        "sku": "FOO-DRY-010",
+        "brand": "Nutro",
+        "name": "Wholesome Essentials Adult Chicken & Brown Rice",
+        "foodType": "chicken",
+        "price": 27.99,
+        "mass": 2260
+      },
+      {
+        "sku": "FOO-DRY-011",
+        "brand": "Instinct",
+        "name": "Raw Boost Grain-Free Real Chicken Dry Food",
+        "foodType": "chicken",
+        "price": 34.99,
+        "mass": 2260
+      },
+      {
+        "sku": "FOO-DRY-012",
+        "brand": "Canidae",
+        "name": "PURE Grain-Free Limited Ingredient Salmon Dry",
+        "foodType": "salmon",
+        "price": 24.99,
+        "mass": 1800
+      },
+      {
+        "sku": "FOO-DRY-013",
+        "brand": "Iams",
+        "name": "ProActive Health Healthy Adult Chicken Dry",
+        "foodType": "chicken",
+        "price": 14.99,
+        "mass": 3170
+      },
+      {
+        "sku": "FOO-DRY-014",
+        "brand": "Halo",
+        "name": "Holistic Wild Salmon & Whitefish Dry Food",
+        "foodType": "salmon",
+        "price": 29.99,
+        "mass": 2720
+      },
+      {
+        "sku": "FOO-DRY-015",
+        "brand": "Solid Gold",
+        "name": "Indigo Moon High Protein Grain-Free Chicken",
+        "foodType": "chicken",
+        "price": 23.99,
+        "mass": 2720
+      }
+]
